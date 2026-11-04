@@ -1,171 +1,156 @@
+// app/projects/page.tsx
 "use client";
 
-import { useState } from "react";
-import ProjectCard from "../../components/ProjectCard";
-import { motion } from "framer-motion";
+import React, { useState, useMemo } from "react";
+import { VERIFIED_PROJECTS, ProjectItem } from "@/data/portfolioData";
+import ProjectCard from "@/components/ProjectCard";
+import ProjectModal from "@/components/ProjectModal";
+import { FiSearch } from "react-icons/fi";
 
-const projects = [
-  {
-    title: "Raaz Universe",
-    description: "A futuristic multi-feature universe website.",
-    image:
-      "https://raaz-universe.vercel.app/static/media/RaazUniverse.1dccccd885161f410ead.png",
-    liveLink: "https://raaz-universe.vercel.app/",
-    githubLink: "https://github.com/Rajmehra725/raaz-universe",
-    category: "Next.js",
-    featured: true,
-  },
-  {
-    title: "Ajax Form",
-    description: "A complete AJAX based form system with live todos.",
-    image: "/images/Ajax.png",
-    liveLink: "https://ajax-form.vercel.app/",
-    githubLink: "https://github.com/Rajmehra725/Ajax-Form-",
-    category: "JavaScript",
-  },
-  {
-    title: "Todos System",
-    description: "Complete Todos management tool built with MERN.",
-    image: "/images/Todos.png",
-    liveLink: "https://to-do-frontend-olive.vercel.app/todos",
-    githubLink: "https://github.com/Rajmehra725/ToDo-Frontend",
-    category: "MERN",
-  },
-  {
-    title: "Raaz Gatex",
-    description: "Creative project management system.",
-    image: "/images/Gatex.png",
-    liveLink: "https://raazgatex.vercel.app/",
-    githubLink: "https://github.com/Rajmehra725/blogwithraaz",
-    category: "Next.js",
-  },
-  {
-    title: "GIAR Website",
-    description: "Goldsmith Institute of Advanced Research official website.",
-    image:
-      "https://raaz-universe.vercel.app/static/media/OfficialGiar.558827572cebcec31d9c.png",
-    liveLink: "https://giar.vercel.app/",
-    githubLink: "https://github.com/Rajmehra725/giar",
-    category: "Next.js",
-    featured: true,
-  },
-  {
-    title: "Lyf",
-    description: "Love Your Life – Next.js based lifestyle platform.",
-    image: "/images/Lyf.png",
-    liveLink: "https://lyf-fv59.onrender.com/",
-    githubLink: "https://github.com/Rajmehra725/lyf",
-    category: "Next.js",
-  },
-  {
-    title: "Radharani",
-    description: "Radharani Barsana Wali – devotional site.",
-    image: "/images/Radharani.png",
-    liveLink: "https://radharani.vercel.app/",
-    githubLink: "https://github.com/Rajmehra725/Radharani",
-    category: "Next.js",
-  },
-  {
-    title: "Roomy",
-    description: "Animated real-estate platform built with Next.js.",
-    image:
-      "https://raaz-universe.vercel.app/static/media/Roomy.4ee493dfd8fd3c85f276.png",
-    liveLink: "https://roomy-ghar.vercel.app/",
-    githubLink: "https://github.com/Rajmehra725/Roomy",
-    category: "Next.js",
-    featured: true,
-  },
+const CATEGORIES = [
+  "All",
+  "Mobile Apps",
+  "SaaS & Web",
+  "AI & 3D",
+  "Full Stack",
 ];
 
-const categories = ["All", "Next.js", "MERN", "JavaScript"];
+export default function ProjectsPage() {
+  const [selectedCategory, setSelectedCategory] = useState("All");
+  const [searchQuery, setSearchQuery] = useState("");
+  const [activeModalProject, setActiveModalProject] = useState<ProjectItem | null>(null);
 
-export default function Projects() {
-  const [filter, setFilter] = useState("All");
+  // Filter projects based on category and search query
+  const filteredProjects = useMemo(() => {
+    return VERIFIED_PROJECTS.filter((project) => {
+      const matchesCategory =
+        selectedCategory === "All" ||
+        project.category === selectedCategory ||
+        (selectedCategory === "SaaS & Web" && project.category === "Next.js");
 
-  const filteredProjects =
-    filter === "All"
-      ? projects
-      : projects.filter((p) => p.category === filter);
+      const query = searchQuery.toLowerCase().trim();
+      const matchesSearch =
+        !query ||
+        project.title.toLowerCase().includes(query) ||
+        project.tagline.toLowerCase().includes(query) ||
+        project.overview.toLowerCase().includes(query) ||
+        project.technologies.some((tech) => tech.toLowerCase().includes(query));
+
+      return matchesCategory && matchesSearch;
+    });
+  }, [selectedCategory, searchQuery]);
 
   return (
-    <main className="relative px-4 py-20 min-h-screen overflow-hidden">
+    <main className="min-h-screen bg-[#05070D] text-[#F5F7FF] pt-28 sm:pt-36 pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        {/* Editorial Eyebrow */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-14 pb-6 border-b border-white/5">
+          <div className="flex items-center gap-3">
+            <span className="text-xs font-mono tracking-[0.25em] text-[#39A9FF] uppercase font-bold">
+              PORTFOLIO // PRODUCTION ARCHITECTURES
+            </span>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#1677FF]" />
+            <span className="text-xs font-mono text-[#5B657A] uppercase">
+              CASE STUDIES
+            </span>
+          </div>
 
-      {/* 🌈 Animated Background */}
-      <motion.div
-        className="absolute inset-0 -z-10 bg-gradient-to-br from-black via-blue-900 to-gray-900 opacity-90"
-        animate={{ backgroundPosition: ["0% 0%", "100% 100%"] }}
-        transition={{ duration: 12, repeat: Infinity, repeatType: "reverse" }}
-      />
+          <span className="text-xs font-mono text-[#929BB0] hidden sm:block">
+            {VERIFIED_PROJECTS.length} VERIFIED REPOSITORIES & DEPLOYMENTS
+          </span>
+        </div>
 
-      {/* Heading */}
-      <motion.h1
-        className="text-4xl sm:text-5xl font-bold mb-6 text-center text-white"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-      >
-        My Projects
-      </motion.h1>
+        {/* Headline & Intro */}
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+          <div className="max-w-2xl">
+            <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-[#F5F7FF] font-editorial mb-4">
+              Verified Projects & <br className="hidden sm:block" />
+              <span className="text-gradient-electric">Case Studies.</span>
+            </h1>
+            <p className="text-base sm:text-lg text-[#929BB0] leading-relaxed">
+              Explore genuine software engineering works across mobile applications, high-throughput digital news platforms, civic tech, and interactive 3D web experiences.
+            </p>
+          </div>
 
-      <p className="text-center text-white/70 mb-10 max-w-2xl mx-auto">
-        A selection of my recent work showcasing MERN stack, Next.js,
-        animations and scalable architecture.
-      </p>
+          {/* Live Search Input */}
+          <div className="relative w-full lg:w-80">
+            <FiSearch className="absolute left-4 top-1/2 -translate-y-1/2 text-[#5B657A]" size={16} />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search tech, title, scope..."
+              className="w-full pl-11 pr-4 py-3 rounded-2xl raaz-pill text-xs text-[#F5F7FF] placeholder-[#5B657A] focus:outline-none focus:border-[#39A9FF] transition"
+            />
+          </div>
+        </div>
 
-      {/* 🔘 Filters */}
-      <div className="flex justify-center gap-4 mb-12 flex-wrap">
-        {categories.map((cat) => (
-          <button
-            key={cat}
-            onClick={() => setFilter(cat)}
-            className={`px-5 py-2 rounded-full border transition ${
-              filter === cat
-                ? "bg-blue-500 text-white border-blue-500"
-                : "bg-white/10 text-white/80 border-white/20 hover:bg-white/20"
-            }`}
-          >
-            {cat}
-          </button>
-        ))}
+        {/* Category Filter Pills */}
+        <div className="flex flex-wrap items-center gap-2 mb-14">
+          {CATEGORIES.map((cat) => (
+            <button
+              key={cat}
+              onClick={() => setSelectedCategory(cat)}
+              className={`px-5 py-2.5 rounded-full text-xs font-semibold tracking-wide transition-all cursor-pointer ${
+                selectedCategory === cat
+                  ? "bg-[#1677FF] text-[#F5F7FF] shadow-[0_10px_25px_rgba(22,119,255,0.35)] scale-102"
+                  : "raaz-pill text-[#929BB0] hover:text-[#F5F7FF] hover:border-white/20"
+              }`}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+
+        {/* Showcase Grid */}
+        {filteredProjects.length > 0 ? (
+          <div className="space-y-8">
+            {/* Top item in large widescreen layout */}
+            {filteredProjects[0] && (
+              <ProjectCard
+                key={filteredProjects[0].id}
+                project={filteredProjects[0]}
+                index={0}
+                onSelect={(p) => setActiveModalProject(p)}
+                cinematicLayout={true}
+              />
+            )}
+
+            {/* Remaining items in 2-column cards */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+              {filteredProjects.slice(1).map((project, idx) => (
+                <ProjectCard
+                  key={project.id}
+                  project={project}
+                  index={idx + 1}
+                  onSelect={(p) => setActiveModalProject(p)}
+                />
+              ))}
+            </div>
+          </div>
+        ) : (
+          <div className="py-20 text-center rounded-3xl raaz-card">
+            <p className="text-sm font-mono text-[#929BB0] mb-4">
+              No projects matched your search &quot;{searchQuery}&quot;.
+            </p>
+            <button
+              onClick={() => {
+                setSelectedCategory("All");
+                setSearchQuery("");
+              }}
+              className="px-6 py-2.5 rounded-xl btn-ghost-raaz text-xs font-semibold"
+            >
+              Reset Filters
+            </button>
+          </div>
+        )}
       </div>
 
-      {/* 🧱 Project Grid */}
-      <motion.div
-        className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-      >
-        {filteredProjects.map((project, idx) => (
-          <motion.div
-            key={idx}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-          >
-            <ProjectCard {...project} />
-          </motion.div>
-        ))}
-      </motion.div>
-
-      {/* 🚀 CTA */}
-      <motion.div
-        className="mt-20 text-center"
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-      >
-        <h2 className="text-3xl font-bold text-white mb-4">
-          Interested in Working Together?
-        </h2>
-        <p className="text-white/70 mb-6">
-          I’m available for freelance projects & full-time opportunities.
-        </p>
-        <a
-          href="/contact"
-          className="inline-block bg-blue-500 px-8 py-3 rounded-lg text-white font-medium hover:bg-blue-600 transition"
-        >
-          Contact Me
-        </a>
-      </motion.div>
+      {/* Case Study Modal */}
+      <ProjectModal
+        project={activeModalProject}
+        onClose={() => setActiveModalProject(null)}
+      />
     </main>
   );
 }

@@ -1,31 +1,144 @@
 // app/layout.tsx
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Inter } from "next/font/google";
 import "./globals.css";
+import { ThemeProvider } from "@/context/ThemeContext";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import LoadingScreen from "@/components/LoadingScreen";
+import { PERSONAL_INFO } from "@/data/portfolioData";
 
-// Google Fonts (Professional)
-import { Poppins } from "next/font/google";
-
-const poppins = Poppins({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-inter",
+  display: "swap",
 });
 
+export const viewport: Viewport = {
+  themeColor: "#05070D",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+};
+
 export const metadata: Metadata = {
-  title: "Raj Mehra | Full-Stack Developer Portfolio",
-  description:
-    "I am Raj Mehra, a MERN Full-Stack Developer & Software Engineer. I build modern websites, apps and UI experiences.",
-  keywords: [
-    "Raj Mehra",
-    "Portfolio",
-    "Full Stack Developer",
-    "MERN Developer",
-    "Web Developer",
-  ],
-  openGraph: {
-    title: "Raj Mehra | Full Stack Developer",
-    description: "Modern portfolio website with animations & Next.js",
-    type: "website",
+  metadataBase: new URL("https://theraazprofile.vercel.app"),
+  title: {
+    default: "Raaz Mehra — Creative Developer & Full Stack Architect",
+    template: "%s | Raaz Mehra",
   },
+  description:
+    "Official portfolio of Raaz Mehra: Creative Developer, Full Stack Developer, and Digital Experience Creator. Engineering immersive 3D digital experiences with Next.js 16, Three.js, React Native, and Framer Motion.",
+  keywords: [
+    "Raaz Mehra",
+    "Creative Developer",
+    "Full Stack Developer",
+    "Digital Experience Creator",
+    "Three.js Developer",
+    "Next.js Architect",
+    "React Native Engineer",
+    "WebGL 3D Portfolio",
+    "Raj Mehra",
+    "Software Engineer India",
+  ],
+  authors: [{ name: "Raaz Mehra", url: "https://theraazprofile.vercel.app" }],
+  creator: "Raaz Mehra",
+  publisher: "Raaz Mehra",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  openGraph: {
+    title: "Raaz Mehra — Creative Developer & Digital Experience Creator",
+    description:
+      "Building digital experiences that feel different. Explore interactive 3D web applications, verified SaaS systems, and mobile architectures.",
+    url: "https://theraazprofile.vercel.app",
+    siteName: "Raaz Mehra Portfolio",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "/profile.webp",
+        width: 800,
+        height: 800,
+        alt: "Raaz Mehra — Creative Developer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Raaz Mehra — Creative Developer & Full Stack Architect",
+    description:
+      "Building digital experiences that feel different. Next.js 16, Three.js, React Native, Framer Motion.",
+    images: ["/profile.webp"],
+    creator: "@raazmehra",
+  },
+  alternates: {
+    canonical: "https://theraazprofile.vercel.app",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  icons: {
+    icon: "/favicon.ico",
+  },
+};
+
+// JSON-LD Structured Data Schema
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://theraazprofile.vercel.app/#person",
+      name: PERSONAL_INFO.name,
+      alternateName: PERSONAL_INFO.legalName,
+      jobTitle: PERSONAL_INFO.title,
+      description: PERSONAL_INFO.bio,
+      url: "https://theraazprofile.vercel.app",
+      image: "https://theraazprofile.vercel.app/profile.webp",
+      sameAs: [
+        PERSONAL_INFO.githubUrl,
+        PERSONAL_INFO.linkedinUrl,
+        PERSONAL_INFO.instagramUrl,
+      ],
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Seoni",
+        addressRegion: "Madhya Pradesh",
+        addressCountry: "India",
+      },
+      knowsAbout: [
+        "Creative Web Development",
+        "Three.js & WebGL",
+        "React",
+        "Next.js",
+        "React Native",
+        "Full Stack Development",
+        "SaaS Architecture",
+        "UI/UX Design",
+        "Mobile App Development",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://theraazprofile.vercel.app/#website",
+      url: "https://theraazprofile.vercel.app",
+      name: "Raaz Mehra Portfolio",
+      publisher: {
+        "@id": "https://theraazprofile.vercel.app/#person",
+      },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -34,74 +147,29 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning className="dark">
       <head>
-        {/* Tailwind CDN */}
-        <script src="https://cdn.tailwindcss.com"></script>
-
-        {/* Favicon */}
-        <link rel="icon" href="/favicon.ico" />
-
-        {/* Smooth Scroll */}
-        <style>{`
-          html {
-            scroll-behavior: smooth;
-          }
-        `}</style>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </head>
+      <body className={`${inter.variable} font-sans antialiased bg-[#05070D] text-[#F5F7FF]`}>
+        <ThemeProvider>
+          {/* Initial Branded Preloader */}
+          <LoadingScreen />
 
-      <body
-        className={`${poppins.className} bg-gradient-to-br from-[#0f0c29] via-[#302b63] to-[#24243e] text-white min-h-screen`}
-      >
-        {/* Floating Background Glow Balls */}
-        <div className="pointer-events-none fixed inset-0 overflow-hidden -z-10">
-          <div className="absolute top-20 left-10 w-52 sm:w-72 h-52 sm:h-72 bg-purple-500 opacity-20 blur-3xl rounded-full animate-pulse"></div>
-          <div className="absolute bottom-10 right-10 w-52 sm:w-72 h-52 sm:h-72 bg-blue-500 opacity-20 blur-3xl rounded-full animate-ping"></div>
-        </div>
+          {/* Floating Minimal Navigation */}
+          <Header />
 
-        {/* Navbar */}
-        <header className="w-full backdrop-blur-xl bg-white/10 shadow-xl sticky top-0 z-50 border-b border-white/10">
-          <nav className="max-w-6xl mx-auto flex flex-wrap justify-between items-center p-4">
-            <h1 className="text-xl sm:text-2xl font-semibold tracking-wide">
-              Raj<span className="text-blue-400">Mehra</span>
-            </h1>
+          {/* Page Body Container */}
+          <div className="min-h-screen">
+            {children}
+          </div>
 
-            <ul className="flex gap-4 sm:gap-6 font-medium text-sm sm:text-lg mt-3 sm:mt-0">
-              <li>
-                <a href="/" className="hover:text-blue-400 transition">
-                  Home
-                </a>
-              </li>
-              <li>
-                <a href="/projects" className="hover:text-blue-400 transition">
-                  Projects
-                </a>
-              </li>
-              <li>
-                <a href="/about" className="hover:text-blue-400 transition">
-                  About
-                </a>
-              </li>
-              <li>
-                <a href="/contact" className="hover:text-blue-400 transition">
-                  Contact
-                </a>
-              </li>
-            </ul>
-          </nav>
-        </header>
-
-        {/* Main Content */}
-        <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          {children}
-        </main>
-
-        {/* Footer */}
-        <footer className="mt-16 sm:mt-20 py-8 sm:py-10 text-center text-white/70 text-xs sm:text-sm">
-          <p className="animate-pulse">
-            © {new Date().getFullYear()} Raj Mehra — All Rights Reserved
-          </p>
-        </footer>
+          {/* Footer */}
+          <Footer />
+        </ThemeProvider>
       </body>
     </html>
   );
