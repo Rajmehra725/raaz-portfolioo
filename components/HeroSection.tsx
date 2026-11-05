@@ -3,6 +3,7 @@
 
 import React, { useState } from "react";
 import dynamic from "next/dynamic";
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
@@ -174,10 +175,13 @@ export default function HeroSection() {
 
             {/* Inner Image Container — Preserves Raaz Mehra's Real Photograph Exactly */}
             <div className="relative w-full h-full rounded-2xl overflow-hidden bg-[#05070D]">
-              <img
+              <Image
                 src={PERSONAL_INFO.profileImage}
-                alt="Raaz Mehra — Creative Developer Portrait"
-                className="w-full h-full object-cover object-center filter contrast-[1.04] brightness-[0.98] transition-transform duration-700 group-hover:scale-105"
+                alt="Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer"
+                fill
+                priority
+                sizes="(max-width: 768px) 100vw, 450px"
+                className="object-cover object-center filter contrast-[1.04] brightness-[0.98] transition-transform duration-700 group-hover:scale-105"
               />
 
               {/* Atmospheric Blue Rim & Vignette Overlays */}

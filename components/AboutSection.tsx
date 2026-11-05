@@ -2,6 +2,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { PERSONAL_INFO, VERIFIED_STATS } from "@/data/portfolioData";
 import { FiDownload, FiCompass, FiTarget } from "react-icons/fi";
@@ -41,11 +42,12 @@ export default function AboutSection() {
             {/* Portrait Frame */}
             <div className="relative rounded-3xl p-3 bg-gradient-to-b from-[#1677FF]/25 via-[#090F1D] to-[#05070D] border border-[#1677FF]/30 shadow-[0_15px_50px_rgba(0,0,0,0.7)] group overflow-hidden">
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-[#05070D]">
-                <img
+                <Image
                   src={PERSONAL_INFO.profileImage}
-                  alt="Raaz Mehra — Editorial Portrait"
-                  className="w-full h-full object-cover filter contrast-[1.03] transition-transform duration-700 group-hover:scale-105"
-                  loading="lazy"
+                  alt="Raj Mehra (Raaz Mehra) — Editorial Portrait"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 400px"
+                  className="object-cover filter contrast-[1.03] transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#05070D] via-transparent to-transparent pointer-events-none" />
               </div>

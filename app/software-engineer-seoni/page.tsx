@@ -4,21 +4,19 @@ import Link from "next/link";
 import { PERSONAL_INFO, VERIFIED_PROJECTS } from "@/data/portfolioData";
 import {
   FiMapPin,
-  FiCheckCircle,
   FiArrowUpRight,
   FiClock,
   FiShield,
   FiSmartphone,
   FiGlobe,
   FiLayers,
-  FiAward,
 } from "react-icons/fi";
-import { FaWhatsapp, FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaWhatsapp } from "react-icons/fa";
 
 export const metadata: Metadata = {
-  title: "Software Engineer & Web Developer in Seoni, Madhya Pradesh | Raaz Mehra",
+  title: "Software Engineer & Web Developer in Seoni, MP | Raj Mehra (Raaz Mehra)",
   description:
-    "Raaz Mehra is a verified Software Engineer and Full-Stack Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance website development, mobile apps (Android/iOS), SaaS architectures, and digital product engineering.",
+    "Raj Mehra (Raaz Mehra) is a verified Full Stack Developer, Web Developer, and App Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance website development, mobile apps (Android/iOS), SaaS architectures, and digital product engineering.",
   keywords: [
     "Raaz Mehra",
     "Raaz Mehra Software Engineer",

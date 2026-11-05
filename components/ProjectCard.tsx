@@ -2,6 +2,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { FiExternalLink, FiGithub, FiArrowUpRight } from "react-icons/fi";
 import { ProjectItem } from "@/data/portfolioData";
@@ -38,11 +39,12 @@ export default function ProjectCard({
         }`}
         onClick={() => onSelect && onSelect(project)}
       >
-        <img
+        <Image
           src={project.image}
           alt={`Preview of ${project.title}`}
-          className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-          loading="lazy"
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
         />
 
         {/* Cinematic Vignette & Ambient Glow */}

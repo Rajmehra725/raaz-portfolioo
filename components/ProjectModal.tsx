@@ -2,6 +2,7 @@
 "use client";
 
 import React, { useEffect } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { ProjectItem } from "@/data/portfolioData";
 import { FiX, FiExternalLink, FiGithub, FiCheck, FiLayers, FiCode } from "react-icons/fi";
@@ -91,13 +92,12 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
 
           {/* Media / Visual Showcase */}
           <div className="relative rounded-2xl overflow-hidden mb-6 aspect-video bg-[#05070D] border border-white/5 flex items-center justify-center">
-            <img
+            <Image
               src={project.image}
               alt={project.title}
-              className="w-full h-full object-cover"
-              onError={(e) => {
-                (e.target as HTMLElement).style.display = "none";
-              }}
+              fill
+              sizes="(max-width: 768px) 100vw, 800px"
+              className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#090F1D]/80 via-transparent to-transparent pointer-events-none" />
           </div>

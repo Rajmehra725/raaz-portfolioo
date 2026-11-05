@@ -33,38 +33,42 @@ export const metadata: Metadata = {
   },
 
   title: {
-    default: "Raaz Mehra — Creative Developer & Full Stack Architect",
-    template: "%s | Raaz Mehra",
+    default: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
+    template: "%s | Raj Mehra (Raaz Mehra)",
   },
 
   description:
-    "Official portfolio of Raaz Mehra: Creative Developer, Full Stack Developer, and Digital Experience Creator. Engineering immersive 3D digital experiences with Next.js 16, Three.js, React Native, and Framer Motion.",
+    "Official portfolio of Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer based in Seoni, Madhya Pradesh, India. Engineering modern websites, React Native mobile apps, Next.js platforms, and immersive digital experiences.",
 
   keywords: [
-    "Raaz Mehra",
-    "Creative Developer",
-    "Full Stack Developer",
-    "Digital Experience Creator",
-    "Three.js Developer",
-    "Next.js Architect",
-    "React Native Engineer",
-    "WebGL 3D Portfolio",
     "Raj Mehra",
-    "Software Engineer India",
+    "Raaz Mehra",
+    "Raj Mehra (Raaz Mehra)",
+    "Full Stack Developer",
+    "App Developer",
     "Web Developer",
     "Software Developer in Seoni",
-    "Website Developer in Seoni",
+    "Software Engineer in Seoni",
+    "Best Software Engineer in Seoni",
+    "Website Development Seoni",
+    "App Developer in Seoni",
+    "React Native Developer",
+    "Next.js Developer",
+    "Software Developer Madhya Pradesh",
+    "Creative Developer",
+    "Three.js Developer",
+    "Digital Experience Creator",
   ],
 
   authors: [
     {
-      name: "Raaz Mehra",
+      name: "Raj Mehra (Raaz Mehra)",
       url: SITE_URL,
     },
   ],
 
-  creator: "Raaz Mehra",
-  publisher: "Raaz Mehra",
+  creator: "Raj Mehra (Raaz Mehra)",
+  publisher: "Raj Mehra (Raaz Mehra)",
 
   formatDetection: {
     email: false,
@@ -73,11 +77,11 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Raaz Mehra — Creative Developer & Digital Experience Creator",
+    title: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
     description:
-      "Building digital experiences that feel different. Explore interactive 3D web applications, SaaS systems, and mobile architectures.",
+      "Building modern websites, cross-platform mobile apps, and high-performance digital experiences. Based in Seoni, Madhya Pradesh, India.",
     url: SITE_URL,
-    siteName: "Raaz Mehra Portfolio",
+    siteName: "Raj Mehra (Raaz Mehra) Portfolio",
     locale: "en_IN",
     type: "website",
     images: [
@@ -85,16 +89,16 @@ export const metadata: Metadata = {
         url: "/profile.webp",
         width: 800,
         height: 800,
-        alt: "Raaz Mehra — Creative Developer",
+        alt: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Raaz Mehra — Creative Developer & Full Stack Architect",
+    title: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
     description:
-      "Building digital experiences that feel different. Next.js, Three.js, React Native, Framer Motion.",
+      "Building modern websites, mobile applications & digital experiences. Next.js, React Native, Three.js.",
     images: ["/profile.webp"],
     creator: "@raazmehra",
   },
@@ -127,10 +131,11 @@ const jsonLd = {
     {
       "@type": "Person",
       "@id": `${SITE_URL}/#person`,
-      name: PERSONAL_INFO.name,
-      alternateName: PERSONAL_INFO.legalName,
-      jobTitle: PERSONAL_INFO.title,
-      description: PERSONAL_INFO.bio,
+      name: "Raj Mehra",
+      alternateName: ["Raaz Mehra", "Raj Mehra (Raaz Mehra)"],
+      jobTitle: "Full Stack Developer & App Developer",
+      description:
+        "Raj Mehra (professionally known as Raaz Mehra) is a Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance web applications, React Native mobile apps, Next.js architecture, and immersive digital experiences.",
       url: SITE_URL,
       image: `${SITE_URL}/profile.webp`,
 
@@ -144,28 +149,37 @@ const jsonLd = {
         "@type": "PostalAddress",
         addressLocality: "Seoni",
         addressRegion: "Madhya Pradesh",
+        postalCode: "480661",
         addressCountry: "IN",
       },
 
+      homeLocation: {
+        "@type": "Place",
+        name: "Seoni, Madhya Pradesh, India",
+      },
+
       knowsAbout: [
+        "Full Stack Development",
+        "Mobile Application Development",
+        "React Native",
+        "Next.js",
+        "React",
+        "TypeScript",
         "Creative Web Development",
         "Three.js & WebGL",
-        "React",
-        "Next.js",
-        "React Native",
-        "Full Stack Development",
         "SaaS Architecture",
         "UI/UX Design",
-        "Mobile App Development",
+        "Website Development",
+        "REST APIs & Cloud Services",
       ],
     },
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
-      name: "Raaz Mehra Portfolio",
+      name: "Raj Mehra (Raaz Mehra) Portfolio",
       description:
-        "Official professional portfolio of Raaz Mehra.",
+        "Official professional portfolio and technical platform of Raj Mehra (Raaz Mehra).",
       publisher: {
         "@id": `${SITE_URL}/#person`,
       },

@@ -1,7 +1,7 @@
 // app/insights/page.tsx
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FiClock, FiCalendar, FiUser, FiArrowUpRight, FiBookOpen, FiTerminal } from "react-icons/fi";
+import { FiClock, FiCalendar, FiUser, FiArrowUpRight, FiTerminal } from "react-icons/fi";
 
 export const metadata: Metadata = {
   title: "Engineering Insights & Software Architecture Hub | Raaz Mehra",

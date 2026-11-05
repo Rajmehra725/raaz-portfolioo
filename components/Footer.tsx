@@ -25,13 +25,13 @@ export default function Footer() {
               <div className="w-9 h-9 rounded-xl bg-[#090F1D] border border-[#1677FF]/40 flex items-center justify-center font-black text-sm text-[#39A9FF] shadow-[0_0_15px_rgba(22,119,255,0.3)]">
                 R
               </div>
-              <span className="font-extrabold tracking-widest text-lg uppercase text-[#F5F7FF]">
-                RAAZ <span className="text-[#39A9FF]">MEHRA</span>
+              <span className="font-extrabold tracking-widest text-base sm:text-lg uppercase text-[#F5F7FF]">
+                RAJ MEHRA <span className="text-[#39A9FF]">(RAAZ)</span>
               </span>
             </Link>
 
             <p className="text-sm text-[#929BB0] max-w-sm leading-relaxed">
-              Creative Developer & Full Stack Architect building digital experiences that feel different. Blending 3D spatial computing with rock-solid engineering.
+              Full Stack Developer & App Developer based in Seoni, MP. Engineering modern websites, mobile apps, and immersive 3D digital experiences.
             </p>
 
             {/* Availability Badge */}
@@ -58,6 +58,8 @@ export default function Footer() {
                 { name: "Cinematic Projects", href: "/#projects" },
                 { name: "Engineering Insights", href: "/insights" },
                 { name: "Software Engineer in Seoni", href: "/software-engineer-seoni" },
+                { name: "Author Profile", href: "/author/raj-mehra" },
+                { name: "Frequently Asked Questions", href: "/#faq" },
                 { name: "Services", href: "/#services" },
                 { name: "Direct Contact", href: "/#contact" },
               ].map((link) => (

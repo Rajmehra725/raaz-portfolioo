@@ -2,6 +2,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   PERSONAL_INFO,
@@ -50,11 +51,13 @@ export default function AboutPage() {
             {/* Centerpiece Portrait Container */}
             <div className="relative rounded-3xl p-3 bg-gradient-to-b from-[#1677FF]/25 via-[#090F1D] to-[#05070D] border border-[#1677FF]/30 shadow-[0_20px_60px_rgba(22,119,255,0.2)] overflow-hidden group">
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-[#05070D]">
-                <img
+                <Image
                   src={PERSONAL_INFO.profileImage}
-                  alt="Raaz Mehra — Creative Developer Portrait"
-                  className="w-full h-full object-cover filter contrast-[1.04] brightness-[0.98] transition-transform duration-700 group-hover:scale-105"
-                  priority-="true"
+                  alt="Raj Mehra (Raaz Mehra) — Portrait"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 450px"
+                  className="object-cover filter contrast-[1.04] brightness-[0.98] transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#05070D] via-transparent to-black/20 pointer-events-none" />
               </div>

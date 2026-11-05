@@ -8,6 +8,7 @@ import ExpertiseSection from "@/components/ExpertiseSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import ServicesSection from "@/components/ServicesSection";
+import FaqSection from "@/components/FaqSection";
 import ContactExperience from "@/components/ContactExperience";
 
 export default function Home() {
@@ -31,7 +32,10 @@ export default function Home() {
       {/* 6. Specialized Development Services */}
       <ServicesSection />
 
-      {/* 7. Contact Experience Hub & Functional Inquiry Form */}
+      {/* 7. Comprehensive FAQ & Search Answer Engine */}
+      <FaqSection />
+
+      {/* 8. Contact Experience Hub & Functional Inquiry Form */}
       <ContactExperience />
     </main>
   );
