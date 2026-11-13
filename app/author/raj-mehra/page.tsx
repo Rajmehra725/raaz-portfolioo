@@ -97,7 +97,7 @@ export default function AuthorProfilePage() {
         alternateName: ["Raaz Mehra", "Raj Mehra (Raaz Mehra)"],
         jobTitle: "Full Stack Developer & App Developer",
         description:
-          "Raj Mehra (professionally known as Raaz Mehra) is a Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance web applications, React Native mobile apps, Next.js architecture, and immersive digital experiences.",
+          "Raj Mehra (professionally known as Raaz Mehra) is a Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance web applications, React Native mobile apps, Next.js architecture, and digital solutions.",
         url: "https://theraazprofile.vercel.app",
         image: "https://theraazprofile.vercel.app/profile.webp",
         sameAs: [
@@ -130,7 +130,7 @@ export default function AuthorProfilePage() {
   );
 
   return (
-    <main className="min-h-screen bg-[#05070D] text-[#F5F7FF] pt-28 sm:pt-36 pb-24 selection:bg-[#1677FF] selection:text-white">
+    <main className="min-h-screen bg-[#05070D] text-[#F8FAFC] pt-28 sm:pt-36 pb-24 selection:bg-[#2563EB] selection:text-white">
       {/* ProfilePage Structured Data */}
       <script
         type="application/ld+json"
@@ -141,23 +141,23 @@ export default function AuthorProfilePage() {
         {/* Navigation Breadcrumb */}
         <nav
           aria-label="Breadcrumb"
-          className="flex items-center gap-2 text-xs font-mono text-[#929BB0] mb-8"
+          className="flex items-center gap-2 text-xs font-mono text-[#94A3B8] mb-8"
         >
-          <Link href="/" className="hover:text-[#39A9FF] transition-colors">
+          <Link href="/" className="hover:text-[#38BDF8] transition-colors">
             Home
           </Link>
           <span>/</span>
-          <span className="text-[#39A9FF]">Author Profile</span>
+          <span className="text-[#38BDF8]">Author Profile</span>
           <span>/</span>
-          <span className="text-[#F5F7FF]">Raj Mehra</span>
+          <span className="text-[#F8FAFC]">Raj Mehra</span>
         </nav>
 
         {/* Author Bio Header Card */}
-        <div className="raaz-card rounded-3xl p-6 sm:p-10 border border-[#1677FF]/30 bg-gradient-to-br from-[#090F1D] to-[#05070D] shadow-[0_20px_60px_rgba(0,0,0,0.8)] mb-14">
+        <div className="raaz-card rounded-3xl p-6 sm:p-10 border border-[#2563EB]/30 bg-gradient-to-br from-[#0A1020] to-[#05070D] shadow-[0_20px_60px_rgba(0,0,0,0.8)] mb-14">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             {/* Centerpiece Author Photograph */}
             <div className="md:col-span-4 flex justify-center">
-              <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-3xl overflow-hidden border-2 border-[#1677FF]/40 shadow-[0_0_40px_rgba(22,119,255,0.3)]">
+              <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-3xl overflow-hidden border-2 border-[#2563EB]/40 shadow-[0_0_40px_rgba(37,99,235,0.3)]">
                 <Image
                   src={PERSONAL_INFO.profileImage}
                   alt="Raj Mehra (Raaz Mehra) — Verified Author & Developer"
@@ -171,33 +171,33 @@ export default function AuthorProfilePage() {
 
             {/* Author Profile Information */}
             <div className="md:col-span-8 space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1677FF]/20 border border-[#1677FF]/40 text-[#39A9FF] text-[11px] font-mono uppercase tracking-wider">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#2563EB]/20 border border-[#2563EB]/40 text-[#38BDF8] text-[11px] font-mono uppercase tracking-wider">
                 <FiCheckCircle size={13} />
                 <span>Verified Author & Technical Contributor</span>
               </div>
 
               <div>
-                <h1 className="text-3xl sm:text-4xl font-extrabold text-[#F5F7FF] tracking-tight">
-                  Raj Mehra <span className="text-[#39A9FF]">(Raaz Mehra)</span>
+                <h1 className="text-3xl sm:text-4xl font-extrabold text-[#F8FAFC] tracking-tight">
+                  Raj Mehra <span className="text-[#38BDF8]">(Raaz Mehra)</span>
                 </h1>
-                <p className="text-base sm:text-lg font-mono text-[#929BB0] mt-1">
+                <p className="text-base sm:text-lg font-mono text-[#94A3B8] mt-1">
                   Full Stack Developer & App Developer
                 </p>
               </div>
 
-              <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#929BB0]">
+              <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#94A3B8]">
                 <div className="flex items-center gap-1.5">
-                  <FiMapPin className="text-[#39A9FF]" />
+                  <FiMapPin className="text-[#38BDF8]" />
                   <span>Seoni, Madhya Pradesh, India (480661)</span>
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <FiGlobe className="text-[#39A9FF]" />
+                  <FiGlobe className="text-[#38BDF8]" />
                   <span>theraazprofile.vercel.app</span>
                 </div>
               </div>
 
-              <p className="text-sm sm:text-base text-[#D4DAE8] leading-relaxed pt-2">
-                Raj Mehra (professionally known as Raaz Mehra) is a software
+              <p className="text-sm sm:text-base text-[#E2E8F0] leading-relaxed pt-2">
+                Raj Mehra (professionally known as Raaz Mehra) is an independent software
                 engineer and digital product developer from Seoni, MP. He is the
                 architect and technical author behind multiple deployed
                 applications including the DeepEdu school management ecosystem,
@@ -210,40 +210,40 @@ export default function AuthorProfilePage() {
                   href={PERSONAL_INFO.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#39A9FF] text-xs font-mono text-[#F5F7FF] hover:text-[#39A9FF] transition-all"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#38BDF8] text-xs font-mono text-[#F8FAFC] hover:text-[#38BDF8] transition-all"
                 >
                   <FaGithub size={14} />
                   <span>GitHub</span>
-                  <FiExternalLink size={11} className="text-[#929BB0]" />
+                  <FiExternalLink size={11} className="text-[#94A3B8]" />
                 </a>
 
                 <a
                   href={PERSONAL_INFO.linkedinUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#39A9FF] text-xs font-mono text-[#F5F7FF] hover:text-[#39A9FF] transition-all"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#38BDF8] text-xs font-mono text-[#F8FAFC] hover:text-[#38BDF8] transition-all"
                 >
-                  <FaLinkedin size={14} className="text-[#39A9FF]" />
+                  <FaLinkedin size={14} className="text-[#38BDF8]" />
                   <span>LinkedIn</span>
-                  <FiExternalLink size={11} className="text-[#929BB0]" />
+                  <FiExternalLink size={11} className="text-[#94A3B8]" />
                 </a>
 
                 <a
                   href={PERSONAL_INFO.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#39A9FF] text-xs font-mono text-[#F5F7FF] hover:text-[#39A9FF] transition-all"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#38BDF8] text-xs font-mono text-[#F8FAFC] hover:text-[#38BDF8] transition-all"
                 >
                   <FaInstagram size={14} className="text-pink-400" />
                   <span>Instagram</span>
-                  <FiExternalLink size={11} className="text-[#929BB0]" />
+                  <FiExternalLink size={11} className="text-[#94A3B8]" />
                 </a>
 
                 <a
                   href={PERSONAL_INFO.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#1677FF] hover:bg-[#39A9FF] text-white text-xs font-mono font-bold transition-all shadow-[0_0_20px_rgba(22,119,255,0.35)]"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#2563EB] hover:bg-[#38BDF8] text-white text-xs font-mono font-bold transition-all shadow-[0_0_20px_rgba(37,99,235,0.35)]"
                 >
                   <FaWhatsapp size={14} />
                   <span>WhatsApp</span>
@@ -253,9 +253,9 @@ export default function AuthorProfilePage() {
           </div>
         </div>
 
-        {/* Entity Disambiguation Notice (Critical for Knowledge Graph Integrity) */}
-        <div className="p-6 rounded-2xl bg-[#090F1D]/50 border border-white/5 mb-14 text-xs font-mono text-[#929BB0] space-y-2">
-          <div className="flex items-center gap-2 text-[#39A9FF] font-bold uppercase tracking-wider">
+        {/* Entity Disambiguation Notice */}
+        <div className="p-6 rounded-2xl bg-[#0A1020]/50 border border-white/5 mb-14 text-xs font-mono text-[#94A3B8] space-y-2">
+          <div className="flex items-center gap-2 text-[#38BDF8] font-bold uppercase tracking-wider">
             <FiTerminal size={14} />
             <span>Search Entity Disambiguation Note</span>
           </div>
@@ -271,13 +271,13 @@ export default function AuthorProfilePage() {
         {/* Verified Technical Publications & Insights */}
         <div className="space-y-8 mb-16">
           <div className="border-b border-white/5 pb-4 flex items-center justify-between">
-            <h2 className="text-2xl font-bold text-[#F5F7FF] flex items-center gap-3">
-              <FiLayers className="text-[#39A9FF]" />
+            <h2 className="text-2xl font-bold text-[#F8FAFC] flex items-center gap-3">
+              <FiLayers className="text-[#38BDF8]" />
               <span>Technical Articles & Architecture Breakdowns</span>
             </h2>
             <Link
-              href="/insights"
-              className="text-xs font-mono text-[#39A9FF] hover:underline inline-flex items-center gap-1"
+              href="/blog"
+              className="text-xs font-mono text-[#38BDF8] hover:underline inline-flex items-center gap-1"
             >
               <span>View All</span>
               <FiArrowUpRight />
@@ -286,19 +286,19 @@ export default function AuthorProfilePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Link
-              href="/insights#deepedu"
-              className="raaz-card p-6 rounded-2xl border border-white/5 hover:border-[#1677FF]/40 transition-all group block space-y-3"
+              href="/blog/architecting-multi-role-saas-deepedu"
+              className="raaz-card p-6 rounded-2xl border border-white/5 hover:border-[#2563EB]/40 transition-all group block space-y-3"
             >
-              <div className="flex items-center justify-between text-[11px] font-mono text-[#929BB0]">
-                <span className="text-[#39A9FF]">Case Study // Full Stack</span>
+              <div className="flex items-center justify-between text-[11px] font-mono text-[#94A3B8]">
+                <span className="text-[#38BDF8]">Case Study // Full Stack</span>
                 <span className="flex items-center gap-1">
                   <FiCalendar /> Jan 2026
                 </span>
               </div>
-              <h3 className="text-lg font-bold text-[#F5F7FF] group-hover:text-[#39A9FF] transition-colors">
+              <h3 className="text-lg font-bold text-[#F8FAFC] group-hover:text-[#38BDF8] transition-colors">
                 DeepEdu: Enterprise School SaaS & Multi-Role Mobile Platform
               </h3>
-              <p className="text-xs text-[#929BB0] line-clamp-2">
+              <p className="text-xs text-[#94A3B8] line-clamp-2">
                 Architectural breakdown of how role-based security, parent
                 notifications, and fee automation were engineered into a
                 production school management ecosystem.
@@ -306,19 +306,19 @@ export default function AuthorProfilePage() {
             </Link>
 
             <Link
-              href="/insights#starnews"
-              className="raaz-card p-6 rounded-2xl border border-white/5 hover:border-[#1677FF]/40 transition-all group block space-y-3"
+              href="/blog/high-throughput-digital-news-star-news"
+              className="raaz-card p-6 rounded-2xl border border-white/5 hover:border-[#2563EB]/40 transition-all group block space-y-3"
             >
-              <div className="flex items-center justify-between text-[11px] font-mono text-[#929BB0]">
-                <span className="text-[#39A9FF]">Engineering // Media</span>
+              <div className="flex items-center justify-between text-[11px] font-mono text-[#94A3B8]">
+                <span className="text-[#38BDF8]">Engineering // Media</span>
                 <span className="flex items-center gap-1">
                   <FiCalendar /> Dec 2025
                 </span>
               </div>
-              <h3 className="text-lg font-bold text-[#F5F7FF] group-hover:text-[#39A9FF] transition-colors">
+              <h3 className="text-lg font-bold text-[#F8FAFC] group-hover:text-[#38BDF8] transition-colors">
                 Star News Networks: High-Concurrency News Ecosystem
               </h3>
-              <p className="text-xs text-[#929BB0] line-clamp-2">
+              <p className="text-xs text-[#94A3B8] line-clamp-2">
                 Techniques used to build sub-second editorial publishing, hybrid
                 caching, and low-latency mobile news consumption on Android and
                 web.
@@ -330,12 +330,12 @@ export default function AuthorProfilePage() {
         {/* Verified Portfolio Projects Authored */}
         <div className="space-y-6">
           <div className="border-b border-white/5 pb-4 flex items-center justify-between">
-            <h2 className="text-2xl font-bold text-[#F5F7FF]">
+            <h2 className="text-2xl font-bold text-[#F8FAFC]">
               Authored Software Systems & Apps
             </h2>
             <Link
               href="/projects"
-              className="text-xs font-mono text-[#39A9FF] hover:underline inline-flex items-center gap-1"
+              className="text-xs font-mono text-[#38BDF8] hover:underline inline-flex items-center gap-1"
             >
               <span>Explore Projects</span>
               <FiArrowUpRight />
@@ -344,23 +344,24 @@ export default function AuthorProfilePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {VERIFIED_PROJECTS.map((proj) => (
-              <div
+              <Link
                 key={proj.id}
-                className="p-5 rounded-2xl bg-[#090F1D] border border-white/5 space-y-2"
+                href={`/projects/${proj.slug}`}
+                className="p-5 rounded-2xl bg-[#0A1020] border border-white/5 space-y-2 hover:border-[#38BDF8]/40 transition block"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-[10px] font-mono text-[#39A9FF] uppercase">
+                  <span className="text-[10px] font-mono text-[#38BDF8] uppercase">
                     {proj.platform}
                   </span>
                   <span className="text-[10px] font-mono text-emerald-400">
                     ● {proj.status}
                   </span>
                 </div>
-                <h4 className="text-sm font-bold text-[#F5F7FF]">{proj.title}</h4>
-                <p className="text-xs text-[#929BB0] line-clamp-2">
+                <h4 className="text-sm font-bold text-[#F8FAFC]">{proj.title}</h4>
+                <p className="text-xs text-[#94A3B8] line-clamp-2">
                   {proj.tagline}
                 </p>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
@@ -369,13 +370,13 @@ export default function AuthorProfilePage() {
         <div className="mt-16 pt-8 border-t border-white/5 flex items-center justify-between">
           <Link
             href="/"
-            className="text-xs font-mono text-[#39A9FF] hover:underline"
+            className="text-xs font-mono text-[#38BDF8] hover:underline"
           >
             ← Return to Home
           </Link>
           <Link
-            href="/software-engineer-seoni"
-            className="text-xs font-mono text-[#929BB0] hover:text-[#39A9FF] transition-colors"
+            href="/software-development-seoni"
+            className="text-xs font-mono text-[#94A3B8] hover:text-[#38BDF8] transition-colors"
           >
             Software Development in Seoni, MP →
           </Link>

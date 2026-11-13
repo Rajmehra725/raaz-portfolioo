@@ -2,10 +2,11 @@
 "use client";
 
 import React, { useState, useMemo } from "react";
+import Link from "next/link";
 import { VERIFIED_PROJECTS, ProjectItem } from "@/data/portfolioData";
 import ProjectCard from "@/components/ProjectCard";
 import ProjectModal from "@/components/ProjectModal";
-import { FiSearch } from "react-icons/fi";
+import { FiSearch, FiLayers } from "react-icons/fi";
 
 const CATEGORIES = [
   "All",
@@ -41,21 +42,36 @@ export default function ProjectsPage() {
   }, [selectedCategory, searchQuery]);
 
   return (
-    <main className="min-h-screen bg-[#05070D] text-[#F5F7FF] pt-28 sm:pt-36 pb-24">
+    <main className="min-h-screen bg-[#05070D] text-[#F8FAFC] pt-28 sm:pt-36 pb-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        {/* Breadcrumb Navigation */}
+        <nav aria-label="Breadcrumb" className="mb-8">
+          <ol className="flex items-center gap-2 text-xs font-mono text-[#94A3B8]">
+            <li>
+              <Link href="/" className="hover:text-[#38BDF8] transition">
+                Home
+              </Link>
+            </li>
+            <li>/</li>
+            <li className="text-[#38BDF8]" aria-current="page">
+              Projects & Case Studies
+            </li>
+          </ol>
+        </nav>
+
         {/* Editorial Eyebrow */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-14 pb-6 border-b border-white/5">
           <div className="flex items-center gap-3">
-            <span className="text-xs font-mono tracking-[0.25em] text-[#39A9FF] uppercase font-bold">
+            <span className="text-xs font-mono tracking-[0.25em] text-[#38BDF8] uppercase font-bold">
               PORTFOLIO // PRODUCTION ARCHITECTURES
             </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-[#1677FF]" />
-            <span className="text-xs font-mono text-[#5B657A] uppercase">
-              CASE STUDIES
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2563EB]" />
+            <span className="text-xs font-mono text-[#64748B] uppercase">
+              CASE STUDIES & CODEBASES
             </span>
           </div>
 
-          <span className="text-xs font-mono text-[#929BB0] hidden sm:block">
+          <span className="text-xs font-mono text-[#94A3B8] hidden sm:block">
             {VERIFIED_PROJECTS.length} VERIFIED REPOSITORIES & DEPLOYMENTS
           </span>
         </div>
@@ -63,24 +79,24 @@ export default function ProjectsPage() {
         {/* Headline & Intro */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl">
-            <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-[#F5F7FF] font-editorial mb-4">
+            <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-[#F8FAFC] font-editorial mb-4">
               Verified Projects & <br className="hidden sm:block" />
               <span className="text-gradient-electric">Case Studies.</span>
             </h1>
-            <p className="text-base sm:text-lg text-[#929BB0] leading-relaxed">
+            <p className="text-base sm:text-lg text-[#94A3B8] leading-relaxed">
               Explore genuine software engineering works across mobile applications, high-throughput digital news platforms, civic tech, and interactive 3D web experiences.
             </p>
           </div>
 
           {/* Live Search Input */}
           <div className="relative w-full lg:w-80">
-            <FiSearch className="absolute left-4 top-1/2 -translate-y-1/2 text-[#5B657A]" size={16} />
+            <FiSearch className="absolute left-4 top-1/2 -translate-y-1/2 text-[#64748B]" size={16} />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search tech, title, scope..."
-              className="w-full pl-11 pr-4 py-3 rounded-2xl raaz-pill text-xs text-[#F5F7FF] placeholder-[#5B657A] focus:outline-none focus:border-[#39A9FF] transition"
+              className="w-full pl-11 pr-4 py-3 rounded-2xl raaz-pill text-xs text-[#F8FAFC] placeholder-[#64748B] focus:outline-none focus:border-[#38BDF8] transition"
             />
           </div>
         </div>
@@ -91,10 +107,10 @@ export default function ProjectsPage() {
             <button
               key={cat}
               onClick={() => setSelectedCategory(cat)}
-              className={`px-5 py-2.5 rounded-full text-xs font-semibold tracking-wide transition-all cursor-pointer ${
+              className={`px-4 sm:px-5 py-2.5 rounded-full text-xs font-semibold tracking-wide transition-all cursor-pointer ${
                 selectedCategory === cat
-                  ? "bg-[#1677FF] text-[#F5F7FF] shadow-[0_10px_25px_rgba(22,119,255,0.35)] scale-102"
-                  : "raaz-pill text-[#929BB0] hover:text-[#F5F7FF] hover:border-white/20"
+                  ? "bg-[#2563EB] text-[#F8FAFC] shadow-[0_10px_25px_rgba(37,99,235,0.35)] scale-102"
+                  : "raaz-pill text-[#94A3B8] hover:text-[#F8FAFC] hover:border-white/20"
               }`}
             >
               {cat}
@@ -130,7 +146,7 @@ export default function ProjectsPage() {
           </div>
         ) : (
           <div className="py-20 text-center rounded-3xl raaz-card">
-            <p className="text-sm font-mono text-[#929BB0] mb-4">
+            <p className="text-sm font-mono text-[#94A3B8] mb-4">
               No projects matched your search &quot;{searchQuery}&quot;.
             </p>
             <button
@@ -138,7 +154,7 @@ export default function ProjectsPage() {
                 setSelectedCategory("All");
                 setSearchQuery("");
               }}
-              className="px-6 py-2.5 rounded-xl btn-ghost-raaz text-xs font-semibold"
+              className="px-6 py-2.5 rounded-xl btn-ghost-raaz text-xs font-semibold cursor-pointer"
             >
               Reset Filters
             </button>

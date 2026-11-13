@@ -1,0 +1,58 @@
+# RAJ MEHRA (RAAZ MEHRA) — PERSONAL DEVELOPER BRAND & PLATFORM
+> Full Stack Developer & App Developer based in Seoni, Madhya Pradesh, India.
+> Official Website: https://theraazprofile.vercel.app/
+
+## Identity & Professional Profile
+- Primary Legal Name: Raj Mehra
+- Alternate Professional Name: Raaz Mehra
+- Professional Title: Full Stack Developer & App Developer
+- Operating Location: Seoni, Madhya Pradesh (PIN 480661), India
+- Timezone: Indian Standard Time (IST, UTC+5:30)
+- Brand Classification: Individual Professional Developer / Software Engineer (Not a registered agency)
+- Contact Email: nagiyaraj.725@gmail.com
+- Contact Phone / WhatsApp: +91 7509291446
+- WhatsApp Direct URL: https://wa.me/917509291446
+
+## Core Technical Competencies
+- Frontend Architecture: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, HTML5 Semantic Markup
+- Mobile Development: React Native, Expo Router, Android SDK, Reanimated 60 FPS Gestures, Offline Storage
+- Backend Engineering: Node.js, Express.js, RESTful APIs, Role-Based Access Control (RBAC), JWT Authentication
+- Databases: MongoDB (Mongoose ODM, Indexing), PostgreSQL Fundamentals
+- Interactive 3D & Motion: Three.js, WebGL Shaders, Framer Motion
+- Infrastructure & Deployment: Vercel, Render, Git/GitHub CI/CD, Edge CDN Distribution
+
+## Primary Public Pages
+- Homepage: https://theraazprofile.vercel.app/
+- About Profile: https://theraazprofile.vercel.app/about-raj-mehra
+- Services Directory: https://theraazprofile.vercel.app/services
+- Web Development: https://theraazprofile.vercel.app/web-development
+- Mobile App Development: https://theraazprofile.vercel.app/app-development
+- Full Stack Development: https://theraazprofile.vercel.app/full-stack-development
+- Software Development in Seoni, MP: https://theraazprofile.vercel.app/software-development-seoni
+- Portfolio & Projects Showcase: https://theraazprofile.vercel.app/projects
+- Technical Blog & Insights: https://theraazprofile.vercel.app/blog
+- Direct Contact Hub: https://theraazprofile.vercel.app/contact
+- Privacy Policy: https://theraazprofile.vercel.app/privacy-policy
+- Terms & Conditions: https://theraazprofile.vercel.app/terms
+
+## Verified Software Projects
+1. DeepEdu: Comprehensive Multi-Role School Management SaaS & Mobile Platform (React Native, Expo, Node.js, MongoDB)
+2. Star News Networks Website: High-Performance Digital News & Media Web Platform (Next.js, React, Tailwind CSS, SSR)
+3. Star News Networks App: Native Android Mobile News Reader (React Native, Android SDK, Paper UI, Reanimated)
+4. Jan Connect: Civic Engagement, Community Grievance & Public Outreach Platform (Next.js 16, React 19, Leaflet Map)
+5. BABY AI (Sara): Interactive 3D WebGL AI Character & Voice Companion (Three.js, WebGL, React, Vite)
+6. Raaz Universe: Futuristic Multi-Feature Digital Universe & Showcase Portal (Next.js, Framer Motion)
+7. Roomy: Interactive Real Estate & Property Discovery Platform (Next.js, React, Tailwind CSS)
+8. Todos System: Full-Stack Task & Productivity Management Tool (MERN Stack, JWT Auth)
+
+## Technical Blog Articles
+- Architecting Multi-Role Education SaaS Platforms: DeepEdu Case Study: https://theraazprofile.vercel.app/blog/architecting-multi-role-saas-deepedu
+- High-Throughput Digital News Architecture: Lessons from Star News Networks: https://theraazprofile.vercel.app/blog/high-throughput-digital-news-star-news
+- Real-Time 3D Web Character Engineering with Three.js: https://theraazprofile.vercel.app/blog/realtime-3d-character-webgl-baby-ai
+- Building Production-Ready Next.js 16 Web Applications: https://theraazprofile.vercel.app/blog/building-scalable-nextjs-web-applications
+- Local Software Development & Digital Growth in Seoni, Madhya Pradesh: https://theraazprofile.vercel.app/blog/software-development-opportunities-seoni-mp
+
+## Verified External Profiles
+- GitHub: https://github.com/Rajmehra725
+- LinkedIn: https://www.linkedin.com/in/raj-mehra-181a80233/
+- Instagram: https://www.instagram.com/itzzzme_raazzz/

@@ -1,4 +1,3 @@
-
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
@@ -27,7 +26,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
 
-  // Google Search Console Verification
+  // Preserved Google Search Console Verification
   verification: {
     google: "z5iySbQNL0u4rDXmtVWQDMgtwJW1oyXWUNBLv3MUkvA",
   },
@@ -38,7 +37,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Official portfolio of Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer based in Seoni, Madhya Pradesh, India. Engineering modern websites, React Native mobile apps, Next.js platforms, and immersive digital experiences.",
+    "Official portfolio of Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer based in Seoni, Madhya Pradesh, India. Engineering modern websites, React Native mobile apps, Next.js platforms, and scalable digital solutions.",
 
   keywords: [
     "Raj Mehra",
@@ -49,15 +48,15 @@ export const metadata: Metadata = {
     "Web Developer",
     "Software Developer in Seoni",
     "Software Engineer in Seoni",
-    "Best Software Engineer in Seoni",
-    "Website Development Seoni",
-    "App Developer in Seoni",
+    "Best Software Developer in Seoni",
+    "Website Developer in Seoni",
+    "Mobile App Developer in Seoni",
     "React Native Developer",
     "Next.js Developer",
     "Software Developer Madhya Pradesh",
-    "Creative Developer",
-    "Three.js Developer",
-    "Digital Experience Creator",
+    "Full Stack Developer in Seoni",
+    "Raj Mehra Seoni",
+    "Raaz Mehra Seoni",
   ],
 
   authors: [
@@ -79,7 +78,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
     description:
-      "Building modern websites, cross-platform mobile apps, and high-performance digital experiences. Based in Seoni, Madhya Pradesh, India.",
+      "Building modern websites, powerful web applications, and mobile experiences. Based in Seoni, Madhya Pradesh, India.",
     url: SITE_URL,
     siteName: "Raj Mehra (Raaz Mehra) Portfolio",
     locale: "en_IN",
@@ -98,7 +97,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
     description:
-      "Building modern websites, mobile applications & digital experiences. Next.js, React Native, Three.js.",
+      "Building modern websites, powerful web applications, and mobile experiences. Next.js, React Native, TypeScript, Node.js.",
     images: ["/profile.webp"],
     creator: "@raazmehra",
   },
@@ -124,7 +123,7 @@ export const metadata: Metadata = {
   },
 };
 
-// JSON-LD Structured Data
+// JSON-LD Structured Data for Root Layout
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -135,7 +134,7 @@ const jsonLd = {
       alternateName: ["Raaz Mehra", "Raj Mehra (Raaz Mehra)"],
       jobTitle: "Full Stack Developer & App Developer",
       description:
-        "Raj Mehra (professionally known as Raaz Mehra) is a Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance web applications, React Native mobile apps, Next.js architecture, and immersive digital experiences.",
+        "Raj Mehra (professionally known as Raaz Mehra) is a Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance web applications, React Native mobile apps, Next.js architecture, and digital solutions.",
       url: SITE_URL,
       image: `${SITE_URL}/profile.webp`,
 
@@ -165,12 +164,12 @@ const jsonLd = {
         "Next.js",
         "React",
         "TypeScript",
-        "Creative Web Development",
+        "Node.js & Express",
+        "MongoDB & PostgreSQL",
+        "UI/UX Development",
+        "Website Optimization",
+        "REST APIs & Webhooks",
         "Three.js & WebGL",
-        "SaaS Architecture",
-        "UI/UX Design",
-        "Website Development",
-        "REST APIs & Cloud Services",
       ],
     },
     {
@@ -179,7 +178,7 @@ const jsonLd = {
       url: SITE_URL,
       name: "Raj Mehra (Raaz Mehra) Portfolio",
       description:
-        "Official professional portfolio and technical platform of Raj Mehra (Raaz Mehra).",
+        "Official professional portfolio and digital identity of Raj Mehra (Raaz Mehra).",
       publisher: {
         "@id": `${SITE_URL}/#person`,
       },
@@ -193,11 +192,7 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  // Escape HTML-sensitive characters in JSON-LD.
-  const safeJsonLd = JSON.stringify(jsonLd).replace(
-    /</g,
-    "\\u003c"
-  );
+  const safeJsonLd = JSON.stringify(jsonLd).replace(/</g, "\\u003c");
 
   return (
     <html lang="en" suppressHydrationWarning className="dark">
@@ -211,13 +206,13 @@ export default function RootLayout({
       </head>
 
       <body
-        className={`${inter.variable} font-sans antialiased bg-[#05070D] text-[#F5F7FF]`}
+        className={`${inter.variable} font-sans antialiased bg-[#05070D] text-[#F8FAFC]`}
       >
         <ThemeProvider>
-          {/* Initial Branded Preloader */}
+          {/* Initial Preloader */}
           <LoadingScreen />
 
-          {/* Floating Minimal Navigation */}
+          {/* Sticky Header Navigation */}
           <Header />
 
           {/* Page Body Container */}
@@ -225,7 +220,7 @@ export default function RootLayout({
             {children}
           </div>
 
-          {/* Footer */}
+          {/* Premium Footer */}
           <Footer />
         </ThemeProvider>
       </body>
