@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="dawnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090A0F"/>
+      <stop offset="48%" stop-color="#191926"/>
+      <stop offset="80%" stop-color="#5C411D"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <radialGradient id="dawnCore" cx="50%" cy="64%" r="48%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#D4AF37" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#dawnSky)"/>
+  <rect width="1600" height="900" fill="url(#dawnCore)"/>
+
+  <!-- Horizon Mountain Ridge -->
+  <path d="M0 640 Q320 570 640 615 T1280 595 T1600 630 L1600 900 L0 900 Z" fill="#0B0C10"/>
+
+  <!-- Interconnected Architectural Nodes Symbolizing Building Opportunity & Employment -->
+  <g stroke="#FDE68A" stroke-opacity="0.45" stroke-width="2" fill="none">
+    <line x1="340" y1="430" x2="560" y2="330"/>
+    <line x1="560" y1="330" x2="800" y2="270"/>
+    <line x1="800" y1="270" x2="1040" y2="330"/>
+    <line x1="1040" y1="330" x2="1260" y2="430"/>
+    <line x1="560" y1="330" x2="800" y2="470"/>
+    <line x1="1040" y1="330" x2="800" y2="470"/>
+    <line x1="800" y1="270" x2="800" y2="470"/>
+  </g>
+
+  <g fill="#D4AF37">
+    <circle cx="340" cy="430" r="8"/>
+    <circle cx="560" cy="330" r="10"/>
+    <circle cx="800" cy="270" r="14" fill="#FEF3C7"/>
+    <circle cx="1040" cy="330" r="10"/>
+    <circle cx="1260" cy="430" r="8"/>
+    <circle cx="800" cy="470" r="11" fill="#FDE68A"/>
+  </g>
+
+  <!-- Closing Motto Banner -->
+  <text x="800" y="755" text-anchor="middle" font-family="Georgia, serif" font-size="25" fill="#FDE68A">BUILDING USEFUL TECHNOLOGY &amp; CREATING OPPORTUNITIES</text>
+  <text x="800" y="795" text-anchor="middle" font-family="monospace" font-size="14" fill="#A8A29E">THE JOURNEY CONTINUES &bull; RAJ MEHRA (RAJ DEHARIYA / RAAZ MEHRA)</text>
+</svg>

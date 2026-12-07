@@ -1,0 +1,83 @@
+/* Scoped Documentary Styles for /biography routes — Zero impact on global portfolio styles */
+
+.bio-shell {
+  --bio-bg: #0b0c0f;
+  --bio-surface: #13151b;
+  --bio-surface-elevated: #1a1d26;
+  --bio-gold: #d4af37;
+  --bio-gold-soft: #f3d06b;
+  --bio-text: #f3efe6;
+  --bio-muted: #b4aea3;
+  --bio-subtle: #7e786e;
+  --bio-border: rgba(212, 175, 55, 0.22);
+  --bio-border-soft: rgba(255, 255, 255, 0.08);
+  background-color: var(--bio-bg);
+  color: var(--bio-text);
+  position: relative;
+}
+
+.bio-serif {
+  font-family: var(--font-bio-serif), Georgia, "Times New Roman", serif;
+}
+
+.bio-sans {
+  font-family: var(--font-bio-sans), var(--font-bio-devanagari), system-ui, sans-serif;
+}
+
+.bio-film-grain {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.055) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+.bio-card {
+  background: linear-gradient(165deg, rgba(22, 24, 32, 0.92), rgba(13, 14, 18, 0.95));
+  border: 1px solid var(--bio-border-soft);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+  transition: border-color 0.35s ease, transform 0.35s ease;
+}
+
+.bio-card:hover {
+  border-color: var(--bio-border);
+}
+
+.bio-gold-gradient {
+  background: linear-gradient(135deg, #f3efe6 0%, #f3d06b 45%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bio-btn-gold {
+  background: linear-gradient(135deg, #d4af37 0%, #b58d1e 100%);
+  color: #0b0c0f;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+  box-shadow: 0 12px 30px -6px rgba(212, 175, 55, 0.42);
+}
+
+.bio-btn-gold:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+  box-shadow: 0 16px 36px -6px rgba(212, 175, 55, 0.58);
+}
+
+.bio-btn-outline {
+  background: rgba(19, 21, 27, 0.85);
+  border: 1px solid var(--bio-border);
+  color: var(--bio-text);
+  transition: all 0.25s ease;
+}
+
+.bio-btn-outline:hover {
+  background: rgba(212, 175, 55, 0.12);
+  border-color: var(--bio-gold-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bio-shell *,
+  .bio-shell *::before,
+  .bio-shell *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

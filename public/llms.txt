@@ -56,3 +56,11 @@
 - GitHub: https://github.com/Rajmehra725
 - LinkedIn: https://www.linkedin.com/in/raj-mehra-181a80233/
 - Instagram: https://www.instagram.com/itzzzme_raazzz/
+
+## Official Bilingual Biography (The Story of Raj Mehra)
+- Also Known As (Same Individual): Raj Mehra, Raj Dehariya, Raaz Mehra
+- Hometown: Bakodi village, Seoni district, Madhya Pradesh, India
+- Education: B.Tech in Computer Science and Engineering, AKS University, Satna (Completed)
+- Bilingual Landing Hub: https://theraazprofile.vercel.app/biography
+- English Biography Edition: https://theraazprofile.vercel.app/biography/en
+- Hindi Biography Edition: https://theraazprofile.vercel.app/biography/hi

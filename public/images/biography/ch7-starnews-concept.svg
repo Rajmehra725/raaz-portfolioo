@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#0C0D12"/>
+  <rect x="120" y="90" width="1360" height="720" rx="24" fill="#14161F" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Conceptual Web News Portal Frame + Mobile Companion -->
+  <g transform="translate(200, 175)">
+    <rect x="0" y="0" width="760" height="480" rx="16" fill="#090A0D" stroke="#2D313E" stroke-width="2"/>
+    <rect x="0" y="0" width="760" height="58" rx="16" fill="#1B1E28"/>
+    <text x="32" y="36" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#D4AF37">STAR NEWS NETWORKS // WEB PORTAL CONCEPT</text>
+    <rect x="32" y="88" width="440" height="210" rx="10" fill="#191C26" stroke="#D4AF37" stroke-opacity="0.2"/>
+    <rect x="492" y="88" width="236" height="95" rx="10" fill="#191C26"/>
+    <rect x="492" y="202" width="236" height="95" rx="10" fill="#191C26"/>
+    <rect x="32" y="322" width="696" height="22" rx="4" fill="#D4AF37" opacity="0.5"/>
+    <rect x="32" y="362" width="520" height="16" rx="4" fill="#3F4454"/>
+    <rect x="32" y="394" width="610" height="16" rx="4" fill="#2A2E3B"/>
+  </g>
+
+  <g transform="translate(1030, 190)">
+    <rect x="0" y="0" width="250" height="465" rx="30" fill="#1D202C" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="3"/>
+    <rect x="14" y="14" width="222" height="437" rx="22" fill="#090A0D"/>
+    <text x="34" y="64" font-family="monospace" font-size="14" fill="#D4AF37">ANDROID NEWS APP</text>
+    <rect x="32" y="92" width="186" height="115" rx="12" fill="#181B25"/>
+    <rect x="32" y="226" width="186" height="75" rx="12" fill="#181B25"/>
+    <rect x="32" y="318" width="186" height="75" rx="12" fill="#181B25"/>
+  </g>
+
+  <text x="800" y="756" text-anchor="middle" font-family="monospace" font-size="16" fill="#A8A29E">ILLUSTRATIVE CONCEPT VISUAL — FIRST CLIENT PROJECT (WEB &amp; ANDROID PLATFORM)</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="sanctumLight" cx="50%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.26"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="deskOak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E2016"/>
+      <stop offset="100%" stop-color="#140D09"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0B0C10"/>
+  <rect width="1600" height="900" fill="url(#sanctumLight)"/>
+
+  <!-- Classical Stone Fortress / Heritage Arch Silhouettes in Background (Respectful Symbolism, Zero Faces) -->
+  <g transform="translate(260, 120)" opacity="0.28" stroke="#D4AF37" stroke-width="2" fill="none">
+    <path d="M120,520 L120,250 Q120,120 260,90 Q400,120 400,250 L400,520"/>
+    <path d="M400,520 L400,250 Q400,120 540,90 Q680,120 680,250 L680,520"/>
+    <path d="M680,520 L680,250 Q680,120 820,90 Q960,120 960,250 L960,520"/>
+  </g>
+
+  <!-- Volumetric Warm Golden Light Columns -->
+  <polygon points="740,0 860,0 1080,640 520,640" fill="#FDE68A" opacity="0.06"/>
+
+  <!-- Oak Desk -->
+  <rect x="0" y="640" width="1600" height="260" fill="url(#deskOak)"/>
+  <line x1="0" y1="640" x2="1600" y2="640" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="2"/>
+
+  <!-- Stacked Heritage & Constitutional Study Volumes -->
+  <g transform="translate(390, 480)">
+    <rect x="0" y="110" width="380" height="50" rx="5" fill="#1E293B" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="2"/>
+    <line x1="25" y1="135" x2="355" y2="135" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="24" y="62" width="340" height="48" rx="5" fill="#451A03" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="2"/>
+    <rect x="50" y="18" width="290" height="44" rx="5" fill="#18181B" stroke="#FDE68A" stroke-opacity="0.45" stroke-width="2"/>
+    <text x="195" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#D4AF37">CONSTITUTION, LAW &amp; ETHICS</text>
+  </g>
+
+  <!-- Open Book & Scales / Courage Motif -->
+  <g transform="translate(860, 520)">
+    <path d="M0,100 Q150,70 300,100 L300,120 Q150,90 0,120 Z" fill="#EAE2D0"/>
+    <path d="M12,92 Q145,62 145,88 L145,108 Q145,84 12,110 Z" fill="#D6CBB4"/>
+    <line x1="150" y1="75" x2="150" y2="112" stroke="#78350F" stroke-width="2"/>
+  </g>
+
+  <!-- Brass Study Lamp -->
+  <g transform="translate(1200, 320)">
+    <rect x="42" y="290" width="110" height="28" rx="14" fill="#92400E" stroke="#D4AF37" stroke-width="2"/>
+    <line x1="97" y1="120" x2="97" y2="290" stroke="#D4AF37" stroke-width="6"/>
+    <path d="M35,120 Q97,65 159,120 Z" fill="#B45309" stroke="#FDE68A" stroke-width="2"/>
+  </g>
+
+  <!-- Bottom Inscribed Principle Line -->
+  <text x="800" y="795" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#FDE68A" opacity="0.85">&quot;Sangati best honi chahiye.&quot; &mdash; Values, Self-Confidence &amp; Company Matter</text>
+</svg>

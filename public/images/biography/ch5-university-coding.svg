@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="campusSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0E12"/>
+      <stop offset="60%" stop-color="#1E1B16"/>
+      <stop offset="100%" stop-color="#3F2E1A"/>
+    </linearGradient>
+    <radialGradient id="codeGlow" cx="62%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#FDE68A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D0E12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#campusSky)"/>
+  <rect width="1600" height="900" fill="url(#codeGlow)"/>
+
+  <!-- Background Architectural College Arches (Generic, No Branding) -->
+  <g transform="translate(80, 120)" opacity="0.32">
+    <rect x="0" y="0" width="1440" height="460" fill="none" stroke="#D4AF37" stroke-opacity="0.25" stroke-width="2"/>
+    <path d="M90,460 L90,210 A120,120 0 0,1 330,210 L330,460" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <path d="M440,460 L440,210 A120,120 0 0,1 680,210 L680,460" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <path d="M790,460 L790,210 A120,120 0 0,1 1030,210 L1030,460" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <path d="M1140,460 L1140,210 A120,120 0 0,1 1380,210 L1380,460" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  </g>
+
+  <!-- Computer Laboratory Workstations Row -->
+  <rect x="0" y="610" width="1600" height="290" fill="#111216"/>
+  <line x1="0" y1="610" x2="1600" y2="610" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="2"/>
+
+  <!-- Left Workstation -->
+  <g transform="translate(180, 355)">
+    <rect x="0" y="0" width="320" height="200" rx="12" fill="#181920" stroke="#3F3F46" stroke-width="3"/>
+    <rect x="14" y="14" width="292" height="172" rx="6" fill="#0B0C10"/>
+    <line x1="36" y1="50" x2="210" y2="50" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="4"/>
+    <line x1="36" y1="74" x2="260" y2="74" stroke="#A8A29E" stroke-opacity="0.4" stroke-width="4"/>
+    <line x1="36" y1="98" x2="180" y2="98" stroke="#A8A29E" stroke-opacity="0.4" stroke-width="4"/>
+    <rect x="135" y="200" width="50" height="55" fill="#1E1E24"/>
+  </g>
+
+  <!-- Center Focal Workstation & Back Silhouette of Learner -->
+  <g transform="translate(590, 290)">
+    <rect x="0" y="0" width="440" height="260" rx="14" fill="#1B1D26" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="3"/>
+    <rect x="18" y="18" width="404" height="224" rx="8" fill="#090A0D"/>
+    <text x="42" y="64" font-family="monospace" font-size="16" fill="#D4AF37">B.TECH COMPUTER SCIENCE &amp; ENGINEERING</text>
+    <line x1="42" y1="84" x2="365" y2="84" stroke="#2D313E" stroke-width="2"/>
+    <text x="42" y="122" font-family="monospace" font-size="16" fill="#E7E5E4">&quot;First, believe that you can do it.&quot;</text>
+    <text x="42" y="154" font-family="monospace" font-size="16" fill="#A8A29E">&quot;Then keep learning and practising.&quot;</text>
+    <rect x="42" y="184" width="150" height="8" rx="4" fill="#D4AF37" opacity="0.65"/>
+    <rect x="190" y="260" width="60" height="60" fill="#23252F"/>
+  </g>
+
+  <!-- Non-identifiable Back-view Student Silhouette Seated -->
+  <g transform="translate(730, 505)" fill="#07080B">
+    <circle cx="80" cy="48" r="42"/>
+    <path d="M-8,195 C-8,125 32,96 80,96 C128,96 168,125 168,195 L168,395 L-8,395 Z"/>
+  </g>
+
+  <!-- Right Workstation -->
+  <g transform="translate(1110, 355)">
+    <rect x="0" y="0" width="310" height="200" rx="12" fill="#181920" stroke="#3F3F46" stroke-width="3"/>
+    <rect x="14" y="14" width="282" height="172" rx="6" fill="#0B0C10"/>
+    <line x1="36" y1="54" x2="230" y2="54" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="4"/>
+    <line x1="36" y1="80" x2="195" y2="80" stroke="#A8A29E" stroke-opacity="0.4" stroke-width="4"/>
+    <line x1="36" y1="106" x2="245" y2="106" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="4"/>
+    <rect x="130" y="200" width="50" height="55" fill="#1E1E24"/>
+  </g>
+</svg>

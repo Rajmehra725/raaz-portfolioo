@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="lampGlow" cx="25%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0B0C10"/>
+  <rect width="1600" height="900" fill="url(#lampGlow)"/>
+
+  <!-- Warm Desk Surface -->
+  <rect x="0" y="660" width="1600" height="240" fill="#131216"/>
+  <line x1="0" y1="660" x2="1600" y2="660" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="2"/>
+
+  <!-- Left Primary Development Monitor (Web Architecture) -->
+  <g transform="translate(220, 175)">
+    <rect x="0" y="0" width="660" height="410" rx="16" fill="#171922" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="3"/>
+    <rect x="18" y="18" width="624" height="374" rx="8" fill="#090A0D"/>
+
+    <!-- Top Editor Tabs -->
+    <rect x="18" y="18" width="624" height="36" rx="4" fill="#12141B"/>
+    <circle cx="42" cy="36" r="5" fill="#EF4444" opacity="0.7"/>
+    <circle cx="62" cy="36" r="5" fill="#D4AF37" opacity="0.8"/>
+    <circle cx="82" cy="36" r="5" fill="#10B981" opacity="0.7"/>
+    <text x="112" y="40" font-family="monospace" font-size="13" fill="#A8A29E">architecture.ts // building real solutions</text>
+
+    <!-- Stylized Code Lines -->
+    <g font-family="monospace" font-size="15">
+      <text x="48" y="96" fill="#D4AF37">export interface SolutionBlueprint &#123;</text>
+      <text x="72" y="128" fill="#EAE6DF">problemSolved: &quot;Real Everyday Workflows&quot;;</text>
+      <text x="72" y="160" fill="#A8A29E">platforms: [&quot;Web Platform&quot;, &quot;Android App&quot;];</text>
+      <text x="72" y="192" fill="#38BDF8">stack: &quot;Full Stack Engineering&quot;;</text>
+      <text x="48" y="224" fill="#D4AF37">&#125;</text>
+      <line x1="48" y1="252" x2="580" y2="252" stroke="#1E2028"/>
+      <text x="48" y="290" fill="#78716C">&#47;&#47; Iterative development, debugging &amp; resilience</text>
+      <rect x="48" y="316" width="220" height="10" rx="4" fill="#D4AF37" opacity="0.4"/>
+      <rect x="48" y="340" width="380" height="10" rx="4" fill="#2D313E"/>
+    </g>
+
+    <rect x="295" y="410" width="70" height="75" fill="#1D1F28"/>
+  </g>
+
+  <!-- Right Vertical Mobile Frame Stand (Android App Mockup) -->
+  <g transform="translate(1030, 145)">
+    <rect x="0" y="0" width="275" height="495" rx="34" fill="#1C1F2A" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="3.5"/>
+    <rect x="14" y="14" width="247" height="467" rx="24" fill="#0B0C10"/>
+    <rect x="92" y="24" width="90" height="14" rx="7" fill="#1C1F2A"/>
+    <text x="36" y="78" font-family="Georgia, serif" font-size="20" fill="#D4AF37">Mobile Engineering</text>
+    <rect x="34" y="102" width="206" height="90" rx="14" fill="#161822" stroke="#D4AF37" stroke-opacity="0.25"/>
+    <rect x="34" y="210" width="206" height="90" rx="14" fill="#161822" stroke="#38BDF8" stroke-opacity="0.25"/>
+    <rect x="34" y="318" width="206" height="90" rx="14" fill="#161822" stroke="#D4AF37" stroke-opacity="0.25"/>
+    <text x="52" y="152" font-family="monospace" font-size="13" fill="#EAE6DF">Star News App</text>
+    <text x="52" y="260" font-family="monospace" font-size="13" fill="#EAE6DF">DeepEdu Concept</text>
+    <text x="52" y="368" font-family="monospace" font-size="13" fill="#EAE6DF">SmileyX Messaging</text>
+  </g>
+</svg>

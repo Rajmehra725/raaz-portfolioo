@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171614"/>
+      <stop offset="55%" stop-color="#111216"/>
+      <stop offset="100%" stop-color="#090A0D"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0D0E12" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="boardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131E18"/>
+      <stop offset="100%" stop-color="#0B130F"/>
+    </linearGradient>
+    <linearGradient id="deskGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3F2E21"/>
+      <stop offset="100%" stop-color="#1E150F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#wallGrad)"/>
+
+  <!-- Tall Classroom Window Casting Golden Morning Rays -->
+  <g transform="translate(80, 90)">
+    <rect x="0" y="0" width="220" height="470" fill="#2A2218" stroke="#574736" stroke-width="6"/>
+    <rect x="16" y="16" width="188" height="210" fill="#FDE68A" opacity="0.32"/>
+    <rect x="16" y="242" width="188" height="212" fill="#D4AF37" opacity="0.22"/>
+    <line x1="110" y1="0" x2="110" y2="470" stroke="#1E1914" stroke-width="6"/>
+    <line x1="0" y1="234" x2="220" y2="234" stroke="#1E1914" stroke-width="6"/>
+  </g>
+
+  <!-- Diagonal Sun Rays Across Classroom -->
+  <polygon points="300,95 1420,880 860,900 80,560" fill="url(#sunBeam)"/>
+
+  <!-- Large Classroom Blackboard -->
+  <g transform="translate(410, 125)">
+    <rect x="0" y="0" width="1020" height="440" rx="8" fill="#2E2219" stroke="#5C4430" stroke-width="8"/>
+    <rect x="22" y="22" width="976" height="396" fill="url(#boardGrad)"/>
+
+    <!-- Mathematics Equations & Geometry Diagrams in Chalk -->
+    <g stroke="#E7E5E4" stroke-opacity="0.72" fill="none" stroke-width="2.2">
+      <text x="64" y="92" font-family="Georgia, serif" font-size="30" fill="#F5F5F4" fill-opacity="0.78" stroke="none">MATHEMATICS &amp; COMPUTATION</text>
+      <line x1="64" y1="108" x2="480" y2="108" stroke="#D4AF37" stroke-opacity="0.65" stroke-width="2"/>
+
+      <text x="68" y="165" font-family="monospace" font-size="24" fill="#E7E5E4" fill-opacity="0.75" stroke="none">a&#178; + b&#178; = c&#178;</text>
+      <text x="68" y="218" font-family="monospace" font-size="22" fill="#E7E5E4" fill-opacity="0.65" stroke="none">&#8747; f(x) dx = F(b) - F(a)</text>
+      <text x="68" y="270" font-family="monospace" font-size="22" fill="#D4AF37" fill-opacity="0.8" stroke="none">x = (-b &#177; &#8730;(b&#178; - 4ac)) / 2a</text>
+      <text x="68" y="330" font-family="monospace" font-size="20" fill="#E7E5E4" fill-opacity="0.58" stroke="none">sin&#178;&#952; + cos&#178;&#952; = 1</text>
+
+      <!-- Geometric Triangle & Coordinate Circle -->
+      <polygon points="710,330 890,330 710,160" stroke="#FDE68A" stroke-opacity="0.65" stroke-width="2.5"/>
+      <rect x="710" y="310" width="20" height="20" stroke="#FDE68A" stroke-opacity="0.55"/>
+      <circle cx="845" cy="195" r="58" stroke="#E7E5E4" stroke-opacity="0.5" stroke-dasharray="6 5"/>
+      <line x1="787" y1="195" x2="903" y2="195" stroke="#D4AF37" stroke-opacity="0.5"/>
+    </g>
+
+    <!-- Chalk Tray & Chalks -->
+    <rect x="18" y="424" width="984" height="14" fill="#463325"/>
+    <rect x="720" y="418" width="42" height="6" rx="2" fill="#F5F5F4" opacity="0.8"/>
+    <rect x="774" y="418" width="32" height="6" rx="2" fill="#FDE68A" opacity="0.7"/>
+  </g>
+
+  <!-- Classroom Foreground Desks & Books -->
+  <g transform="translate(260, 625)">
+    <rect x="0" y="0" width="480" height="32" rx="4" fill="url(#deskGrad)" stroke="#57412F" stroke-width="2"/>
+    <rect x="35" y="32" width="24" height="240" fill="#17120E"/>
+    <rect x="420" y="32" width="24" height="240" fill="#17120E"/>
+
+    <!-- Stack of Notebooks & Pen -->
+    <rect x="70" y="-18" width="140" height="18" rx="2" fill="#78350F" stroke="#D4AF37" stroke-opacity="0.4"/>
+    <rect x="82" y="-34" width="124" height="16" rx="2" fill="#1E293B" stroke="#94A3B8" stroke-opacity="0.35"/>
+    <rect x="245" y="-12" width="118" height="12" rx="1" fill="#EAE6DF" opacity="0.85"/>
+    <line x1="275" y1="-6" x2="345" y2="-6" stroke="#D4AF37" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(880, 650)">
+    <rect x="0" y="0" width="460" height="32" rx="4" fill="url(#deskGrad)" stroke="#57412F" stroke-width="2"/>
+    <rect x="35" y="32" width="24" height="215" fill="#15100D"/>
+    <rect x="405" y="32" width="24" height="215" fill="#15100D"/>
+    <rect x="130" y="-16" width="150" height="16" rx="2" fill="#292524" stroke="#D4AF37" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Ambient Floor Horizon -->
+  <rect x="0" y="860" width="1600" height="40" fill="#08090B" opacity="0.85"/>
+</svg>

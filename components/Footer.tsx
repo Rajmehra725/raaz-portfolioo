@@ -60,6 +60,7 @@ export default function Footer() {
             <ul className="space-y-2 text-xs sm:text-sm text-[#94A3B8]">
               {[
                 { name: "Home", href: "/" },
+                { name: "Biography (The Story)", href: "/biography" },
                 { name: "About Raj Mehra", href: "/about-raj-mehra" },
                 { name: "All Services", href: "/services" },
                 { name: "Web Development", href: "/web-development" },

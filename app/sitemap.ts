@@ -14,6 +14,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
+      url: `${baseUrl}/biography`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.95,
+      alternates: {
+        languages: {
+          en: `${baseUrl}/biography/en`,
+          hi: `${baseUrl}/biography/hi`,
+        },
+      },
+    },
+    {
+      url: `${baseUrl}/biography/en`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.95,
+      alternates: {
+        languages: {
+          en: `${baseUrl}/biography/en`,
+          hi: `${baseUrl}/biography/hi`,
+        },
+      },
+    },
+    {
+      url: `${baseUrl}/biography/hi`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.95,
+      alternates: {
+        languages: {
+          en: `${baseUrl}/biography/en`,
+          hi: `${baseUrl}/biography/hi`,
+        },
+      },
+    },
+    {
       url: `${baseUrl}/software-development-seoni`,
       lastModified,
       changeFrequency: "weekly",
