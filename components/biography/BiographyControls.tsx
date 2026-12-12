@@ -155,7 +155,7 @@ export function DocumentaryControlRail({
         {tocOpen && (
           <div className="max-w-7xl mx-auto mt-3 pt-3 border-t border-white/10 max-h-[48vh] overflow-y-auto">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 pb-1">
-              {chapters.map((ch, idx) => {
+              {chapters.map((ch) => {
                 const isActive = ch.id === activeChapterId;
                 return (
                   <button
@@ -169,7 +169,7 @@ export function DocumentaryControlRail({
                     }`}
                   >
                     <span className="font-mono text-[11px] text-[#D4AF37] shrink-0">
-                      {String(idx + 1).padStart(2, "0")}
+                      {String(ch.number).padStart(2, "0")}
                     </span>
                     <span className="font-medium truncate">{ch.title}</span>
                   </button>

@@ -17,7 +17,7 @@
 }
 
 .bio-serif {
-  font-family: var(--font-bio-serif), Georgia, "Times New Roman", serif;
+  font-family: var(--font-bio-serif), var(--font-bio-devanagari), Georgia, "Times New Roman", serif;
 }
 
 .bio-sans {

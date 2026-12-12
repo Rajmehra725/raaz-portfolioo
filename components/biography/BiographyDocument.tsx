@@ -44,6 +44,7 @@ export default function BiographyDocument({ content, locale }: BiographyDocument
         jobTitle: "Software Engineer",
         description: content.aeoBlock.summary,
         url: `${siteUrl}/`,
+        image: `${siteUrl}/profile.webp`,
         address: {
           "@type": "PostalAddress",
           addressLocality: "Seoni",
@@ -70,6 +71,7 @@ export default function BiographyDocument({ content, locale }: BiographyDocument
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         url: `${siteUrl}/`,
+        image: `${siteUrl}/profile.webp`,
         name: "Raj Mehra Portfolio",
         publisher: {
           "@id": `${siteUrl}/#person`,
@@ -218,7 +220,11 @@ export default function BiographyDocument({ content, locale }: BiographyDocument
                 )}
               </h1>
 
-              <p className="bio-serif text-2xl sm:text-3xl lg:text-4xl font-medium bio-gold-gradient italic">
+              <p
+                className={`bio-serif text-2xl sm:text-3xl lg:text-4xl font-medium bio-gold-gradient leading-normal ${
+                  isHindi ? "" : "italic"
+                }`}
+              >
                 {content.hero.subtitle}
               </p>
 
@@ -313,14 +319,14 @@ export default function BiographyDocument({ content, locale }: BiographyDocument
                 </h3>
                 <nav aria-label={content.tocTitle}>
                   <ol className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                    {visibleChapters.map((ch, idx) => (
+                    {visibleChapters.map((ch) => (
                       <li key={ch.id}>
                         <a
                           href={`#${ch.id}`}
                           className="flex items-center gap-2.5 px-3 py-2 rounded-xl bg-[#0B0C0F]/70 border border-white/5 text-xs text-[#B4AEA3] hover:text-[#F3D06B] hover:border-[#D4AF37]/40 transition"
                         >
                           <span className="font-mono text-[#D4AF37] shrink-0">
-                            {String(idx + 1).padStart(2, "0")}.
+                            {String(ch.number).padStart(2, "0")}.
                           </span>
                           <span className="truncate">{ch.title}</span>
                         </a>
@@ -376,14 +382,14 @@ export default function BiographyDocument({ content, locale }: BiographyDocument
               {content.timelineTitle}
             </h2>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-              {visibleChapters.map((ch, idx) => (
+              {visibleChapters.map((ch) => (
                 <a
                   key={ch.id}
                   href={`#${ch.id}`}
                   className="p-3.5 rounded-2xl bg-[#0B0C0F]/80 border border-white/5 hover:border-[#D4AF37]/45 transition group block space-y-1"
                 >
                   <span className="text-[10px] font-mono uppercase tracking-wider text-[#D4AF37] block">
-                    {String(idx + 1).padStart(2, "0")} • {ch.timelineLabel}
+                    {String(ch.number).padStart(2, "0")} • {ch.timelineLabel}
                   </span>
                   <span className="text-xs font-semibold text-[#EAE6DF] group-hover:text-[#F3D06B] line-clamp-2 transition">
                     {ch.title}

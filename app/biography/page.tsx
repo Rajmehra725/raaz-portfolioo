@@ -50,6 +50,23 @@ export const metadata: Metadata = {
       },
     ],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "The Story of Raj Mehra — Bilingual Official Biography",
+    description:
+      "Read the complete verified story of Raj Mehra (Raj Dehariya / Raaz Mehra) in English and Hindi.",
+    images: ["/profile.webp"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function BiographyLandingPage() {
@@ -63,6 +80,7 @@ export default function BiographyLandingPage() {
         alternateName: ["Raj Dehariya", "Raaz Mehra"],
         jobTitle: "Software Engineer",
         url: `${siteUrl}/`,
+        image: `${siteUrl}/profile.webp`,
         address: {
           "@type": "PostalAddress",
           addressLocality: "Seoni",
@@ -218,7 +236,7 @@ export default function BiographyLandingPage() {
           {/* Verified External & Portfolio Links */}
           <footer className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-[#B4AEA3]">
             <div className="flex flex-wrap items-center gap-3">
-              <Link href="/about" className="hover:text-[#F3D06B] transition">
+              <Link href="/about-raj-mehra" className="hover:text-[#F3D06B] transition">
                 About
               </Link>
               <span>•</span>

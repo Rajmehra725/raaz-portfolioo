@@ -552,7 +552,7 @@ const ENGLISH_CONTENT: BiographyLocaleContent = {
     screenshotLabel: "Actual Repository Screenshot",
     explorePortfolioTitle: "Continue Exploring Raj Mehra's Official Work",
     links: [
-      { label: "About", href: "/about" },
+      { label: "About", href: "/about-raj-mehra" },
       { label: "Career & Education", href: "/#experience" },
       { label: "Projects", href: "/projects" },
       { label: "Services", href: "/services" },
@@ -980,7 +980,7 @@ const HINDI_CONTENT: BiographyLocaleContent = {
     screenshotLabel: "वास्तविक रिपॉजिटरी स्क्रीनशॉट",
     explorePortfolioTitle: "राज मेहरा के कार्य और पोर्टफोलियो को आगे देखें",
     links: [
-      { label: "परिचय (About)", href: "/about" },
+      { label: "परिचय (About)", href: "/about-raj-mehra" },
       { label: "शिक्षा एवं करियर (Education & Career)", href: "/#experience" },
       { label: "प्रोजेक्ट्स (Projects)", href: "/projects" },
       { label: "सेवाएँ (Services)", href: "/services" },
