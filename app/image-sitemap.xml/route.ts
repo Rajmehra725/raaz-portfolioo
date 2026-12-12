@@ -16,7 +16,7 @@ export async function GET() {
   const photos = getScannedGalleryItems();
   const seenUrls = new Set<string>();
 
-  const imageEntries = photos
+  const galleryEntries = photos
     .map((photo) => {
       const imageUrl = `${GALLERY_SITE_URL}${photo.jpegFallbackSrc}`;
       if (seenUrls.has(imageUrl)) return "";
@@ -33,12 +33,49 @@ export async function GET() {
     .filter(Boolean)
     .join("\n");
 
+  const profileImages = [
+    {
+      loc: `${GALLERY_SITE_URL}/images/raj-mehra-profile-portrait.webp`,
+      title: "Raj Mehra (Raaz Mehra) — Official Developer Portrait",
+      caption:
+        "Official portrait photograph of Raj Mehra (Raaz Mehra), Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India.",
+    },
+    {
+      loc: `${GALLERY_SITE_URL}/images/raj-mehra-profile-square.webp`,
+      title: "Raj Mehra (Raaz Mehra) — Square Identity Portrait",
+      caption:
+        "Square cropped profile image of Raj Mehra (Raaz Mehra) derived from his mirror reflection photograph.",
+    },
+    {
+      loc: `${GALLERY_SITE_URL}/images/raj-mehra-profile-landscape.webp`,
+      title: "Raj Mehra (Raaz Mehra) — Social & OpenGraph Profile Portrait",
+      caption:
+        "Widescreen profile portrait of Raj Mehra (Raaz Mehra), Full Stack & App Developer and M.Tech CSE (AI/ML Pursuing) scholar.",
+    },
+  ];
+
+  const profileEntries = profileImages
+    .map((img) =>
+      [
+        "    <image:image>",
+        `      <image:loc>${escapeXml(img.loc)}</image:loc>`,
+        `      <image:title>${escapeXml(img.title)}</image:title>`,
+        `      <image:caption>${escapeXml(img.caption)}</image:caption>`,
+        "    </image:image>",
+      ].join("\n")
+    )
+    .join("\n");
+
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>${escapeXml(`${GALLERY_SITE_URL}/`)}</loc>
+${profileEntries}
+  </url>
+  <url>
     <loc>${escapeXml(`${GALLERY_SITE_URL}/gallery`)}</loc>
-${imageEntries}
+${galleryEntries}
   </url>
 </urlset>
 `;

@@ -32,31 +32,28 @@ export const metadata: Metadata = {
   },
 
   title: {
-    default: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
+    default: "Raj Mehra (Raaz Mehra) | Full Stack & App Developer in Seoni",
     template: "%s | Raj Mehra (Raaz Mehra)",
   },
 
   description:
-    "Official portfolio of Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer based in Seoni, Madhya Pradesh, India. Engineering modern websites, React Native mobile apps, Next.js platforms, and scalable digital solutions.",
+    "Discover Raj Mehra (Raaz Mehra), a Full Stack Developer and App Developer from Seoni, Madhya Pradesh, focused on modern web applications, mobile development and AI/ML.",
 
   keywords: [
     "Raj Mehra",
     "Raaz Mehra",
     "Raj Mehra (Raaz Mehra)",
-    "Full Stack Developer",
-    "App Developer",
-    "Web Developer",
-    "Software Developer in Seoni",
-    "Software Engineer in Seoni",
-    "Best Software Developer in Seoni",
-    "Website Developer in Seoni",
-    "Mobile App Developer in Seoni",
-    "React Native Developer",
-    "Next.js Developer",
-    "Software Developer Madhya Pradesh",
-    "Full Stack Developer in Seoni",
     "Raj Mehra Seoni",
     "Raaz Mehra Seoni",
+    "Full Stack Developer in Seoni",
+    "App Developer in Seoni",
+    "Web Developer in Seoni",
+    "Software Developer in Seoni",
+    "Full Stack Developer",
+    "App Developer",
+    "React Native Developer",
+    "Next.js Developer",
+    "M.Tech CSE AI ML AKS University Satna",
   ],
 
   authors: [
@@ -76,30 +73,35 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
+    title: "Raj Mehra (Raaz Mehra) | Full Stack & App Developer in Seoni",
     description:
-      "Building modern websites, powerful web applications, and mobile experiences. Based in Seoni, Madhya Pradesh, India.",
+      "Discover Raj Mehra (Raaz Mehra), a Full Stack Developer and App Developer from Seoni, Madhya Pradesh, focused on modern web applications, mobile development and AI/ML.",
     url: SITE_URL,
     siteName: "Raj Mehra (Raaz Mehra) Portfolio",
     locale: "en_IN",
     type: "website",
     images: [
       {
-        url: "/profile.webp",
+        url: "/images/raj-mehra-profile-landscape.webp",
+        width: 1200,
+        height: 630,
+        alt: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer in Seoni",
+      },
+      {
+        url: "/images/raj-mehra-profile-square.webp",
         width: 800,
         height: 800,
-        alt: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
+        alt: "Raj Mehra (Raaz Mehra) Official Portrait",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer",
+    title: "Raj Mehra (Raaz Mehra) | Full Stack & App Developer in Seoni",
     description:
-      "Building modern websites, powerful web applications, and mobile experiences. Next.js, React Native, TypeScript, Node.js.",
-    images: ["/profile.webp"],
-    creator: "@raazmehra",
+      "Full Stack Developer & App Developer from Seoni, Madhya Pradesh, building modern websites, mobile apps, and studying AI/ML.",
+    images: ["/images/raj-mehra-profile-landscape.webp"],
   },
 
   alternates: {
@@ -131,18 +133,33 @@ const jsonLd = {
       "@type": "Person",
       "@id": `${SITE_URL}/#person`,
       name: "Raj Mehra",
-      alternateName: ["Raaz Mehra", "Raj Mehra (Raaz Mehra)"],
+      alternateName: "Raaz Mehra",
       jobTitle: "Full Stack Developer & App Developer",
       description:
-        "Raj Mehra (professionally known as Raaz Mehra) is a Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance web applications, React Native mobile apps, Next.js architecture, and digital solutions.",
+        "Raj Mehra, professionally known as Raaz Mehra, is an independent Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. He focuses on building modern web applications, full-stack software solutions and mobile applications, with an academic specialization in Artificial Intelligence and Machine Learning.",
       url: SITE_URL,
-      image: `${SITE_URL}/profile.webp`,
+      image: [
+        `${SITE_URL}/images/raj-mehra-profile-square.webp`,
+        `${SITE_URL}/images/raj-mehra-profile-portrait.webp`,
+        `${SITE_URL}/images/raj-mehra-profile-landscape.webp`,
+      ],
 
       sameAs: [
+        PERSONAL_INFO.instagramUrl,
         PERSONAL_INFO.githubUrl,
         PERSONAL_INFO.linkedinUrl,
-        PERSONAL_INFO.instagramUrl,
       ].filter(Boolean),
+
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "AKS University",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Satna",
+          addressRegion: "Madhya Pradesh",
+          addressCountry: "IN",
+        },
+      },
 
       address: {
         "@type": "PostalAddress",
@@ -159,17 +176,19 @@ const jsonLd = {
 
       knowsAbout: [
         "Full Stack Development",
+        "Web Application Development",
         "Mobile Application Development",
+        "Frontend Development",
+        "Backend Development",
+        "API Development & Integration",
+        "Database Management",
         "React Native",
         "Next.js",
-        "React",
         "TypeScript",
         "Node.js & Express",
         "MongoDB & PostgreSQL",
-        "UI/UX Development",
-        "Website Optimization",
-        "REST APIs & Webhooks",
-        "Three.js & WebGL",
+        "Artificial Intelligence",
+        "Machine Learning",
       ],
     },
     {

@@ -97,7 +97,7 @@ export default function GalleryPage() {
   const primaryImageUrl =
     photos[0] !== undefined
       ? `${GALLERY_SITE_URL}${photos[0].jpegFallbackSrc}`
-      : `${GALLERY_SITE_URL}/profile.webp`;
+      : `${GALLERY_SITE_URL}/images/raj-mehra-profile-square.webp`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -110,7 +110,7 @@ export default function GalleryPage() {
         jobTitle: "Software Engineer",
         description: GALLERY_AEO_INTRO,
         url: `${GALLERY_SITE_URL}/`,
-        image: `${GALLERY_SITE_URL}/profile.webp`,
+        image: `${GALLERY_SITE_URL}/images/raj-mehra-profile-square.webp`,
         sameAs: VERIFIED_GALLERY_SAME_AS,
       },
       {

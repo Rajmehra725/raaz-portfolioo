@@ -44,7 +44,7 @@ export default function BiographyDocument({ content, locale }: BiographyDocument
         jobTitle: "Software Engineer",
         description: content.aeoBlock.summary,
         url: `${siteUrl}/`,
-        image: `${siteUrl}/profile.webp`,
+        image: `${siteUrl}/images/raj-mehra-profile-square.webp`,
         address: {
           "@type": "PostalAddress",
           addressLocality: "Seoni",
@@ -71,7 +71,7 @@ export default function BiographyDocument({ content, locale }: BiographyDocument
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
         url: `${siteUrl}/`,
-        image: `${siteUrl}/profile.webp`,
+        image: `${siteUrl}/images/raj-mehra-profile-square.webp`,
         name: "Raj Mehra Portfolio",
         publisher: {
           "@id": `${siteUrl}/#person`,

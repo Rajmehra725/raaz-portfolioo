@@ -6,9 +6,14 @@
 - Primary Legal Name: Raj Mehra
 - Alternate Professional Name: Raaz Mehra
 - Professional Title: Full Stack Developer & App Developer
+- Academic Focus: Master of Technology (M.Tech) in Computer Science & Engineering (AI/ML) at AKS University, Satna, Madhya Pradesh — Currently Pursuing (Prior Degree: B.Tech CSE — Completed)
 - Operating Location: Seoni, Madhya Pradesh (PIN 480661), India
 - Timezone: Indian Standard Time (IST, UTC+5:30)
 - Brand Classification: Individual Professional Developer / Software Engineer (Not a registered agency)
+- Official Profile Portraits:
+  - Square: https://theraazprofile.vercel.app/images/raj-mehra-profile-square.webp
+  - Portrait: https://theraazprofile.vercel.app/images/raj-mehra-profile-portrait.webp
+  - Landscape: https://theraazprofile.vercel.app/images/raj-mehra-profile-landscape.webp
 - Contact Email: nagiyaraj.725@gmail.com
 - Contact Phone / WhatsApp: +91 7509291446
 - WhatsApp Direct URL: https://wa.me/917509291446
@@ -44,8 +49,10 @@
 6. Raaz Universe: Futuristic Multi-Feature Digital Universe & Showcase Portal (Next.js, Framer Motion)
 7. Roomy: Interactive Real Estate & Property Discovery Platform (Next.js, React, Tailwind CSS)
 8. Todos System: Full-Stack Task & Productivity Management Tool (MERN Stack, JWT Auth)
+9. SmileyX (RaazChat Pro): Real-Time Messaging & Communication Application (React Native, Expo Router, Node.js, Express 5, Socket.IO, MongoDB)
 
 ## Technical Blog Articles
+- Academic Exploration in Artificial Intelligence & Machine Learning During M.Tech CSE: https://theraazprofile.vercel.app/blog/exploring-ai-ml-foundations-mtech-cse
 - Architecting Multi-Role Education SaaS Platforms: DeepEdu Case Study: https://theraazprofile.vercel.app/blog/architecting-multi-role-saas-deepedu
 - High-Throughput Digital News Architecture: Lessons from Star News Networks: https://theraazprofile.vercel.app/blog/high-throughput-digital-news-star-news
 - Real-Time 3D Web Character Engineering with Three.js: https://theraazprofile.vercel.app/blog/realtime-3d-character-webgl-baby-ai

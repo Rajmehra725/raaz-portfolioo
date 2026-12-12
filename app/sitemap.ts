@@ -13,6 +13,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "daily",
       priority: 1.0,
+      images: [
+        `${baseUrl}/images/raj-mehra-profile-portrait.webp`,
+        `${baseUrl}/images/raj-mehra-profile-square.webp`,
+        `${baseUrl}/images/raj-mehra-profile-landscape.webp`,
+      ],
     },
     {
       url: `${baseUrl}/gallery`,
@@ -68,6 +73,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "weekly",
       priority: 0.9,
+      images: [
+        `${baseUrl}/images/raj-mehra-profile-portrait.webp`,
+        `${baseUrl}/images/raj-mehra-profile-square.webp`,
+      ],
     },
     {
       url: `${baseUrl}/services`,

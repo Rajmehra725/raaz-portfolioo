@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     type: "profile",
     images: [
       {
-        url: "/profile.webp",
+        url: "/images/raj-mehra-profile-square.webp",
         width: 800,
         height: 800,
         alt: "Raj Mehra (Raj Dehariya / Raaz Mehra) — Software Engineer Biography",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: content.meta.title,
     description: content.meta.description,
-    images: ["/profile.webp"],
+    images: ["/images/raj-mehra-profile-landscape.webp"],
   },
   robots: {
     index: true,

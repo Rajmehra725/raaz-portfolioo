@@ -7,6 +7,7 @@ import {
   TIMELINE_EXPERIENCE,
   EDUCATION_DATA,
   SKILLS_DATA,
+  VERIFIED_PROJECTS,
 } from "@/data/portfolioData";
 import {
   FiDownload,
@@ -24,22 +25,28 @@ import { FaWhatsapp, FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 export const metadata: Metadata = {
   title: "About Raj Mehra (Raaz Mehra) | Full Stack & App Developer",
   description:
-    "Detailed professional profile and background of Raj Mehra (Raaz Mehra), Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in Next.js, React Native, Node.js, and modern digital experiences.",
+    "Raj Mehra, professionally known as Raaz Mehra, is an independent Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. He focuses on building modern web applications, full-stack software solutions and mobile applications, with an academic specialization in Artificial Intelligence and Machine Learning.",
   alternates: {
     canonical: "https://theraazprofile.vercel.app/about-raj-mehra",
   },
   openGraph: {
     title: "About Raj Mehra (Raaz Mehra) — Full Stack & App Developer",
     description:
-      "Engineering philosophy, Computer Science background, career timeline, and verified technical capabilities of Raj Mehra based in Seoni, MP, India.",
+      "Official biography, M.Tech CSE (AI/ML Pursuing) education at AKS University Satna, engineering experience, and verified social profiles of Raj Mehra based in Seoni, MP.",
     url: "https://theraazprofile.vercel.app/about-raj-mehra",
     type: "profile",
     images: [
       {
-        url: "/profile.webp",
+        url: "/images/raj-mehra-profile-landscape.webp",
+        width: 1200,
+        height: 630,
+        alt: "Raj Mehra (Raaz Mehra) — Full Stack & App Developer",
+      },
+      {
+        url: "/images/raj-mehra-profile-square.webp",
         width: 800,
         height: 800,
-        alt: "Raj Mehra (Raaz Mehra)",
+        alt: "Raj Mehra (Raaz Mehra) Official Portrait",
       },
     ],
   },
@@ -48,53 +55,94 @@ export const metadata: Metadata = {
 export default function AboutRajMehraPage() {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    mainEntity: {
-      "@type": "Person",
-      name: "Raj Mehra",
-      alternateName: ["Raaz Mehra", "Raj Mehra (Raaz Mehra)"],
-      jobTitle: "Full Stack Developer & App Developer",
-      description:
-        "Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India.",
-      url: "https://theraazprofile.vercel.app",
-      image: "https://theraazprofile.vercel.app/profile.webp",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Seoni",
-        addressRegion: "Madhya Pradesh",
-        postalCode: "480661",
-        addressCountry: "IN",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://theraazprofile.vercel.app/#person",
+        name: "Raj Mehra",
+        alternateName: "Raaz Mehra",
+        jobTitle: "Full Stack Developer & App Developer",
+        description:
+          "Raj Mehra, professionally known as Raaz Mehra, is an independent Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. He focuses on building modern web applications, full-stack software solutions and mobile applications, with an academic specialization in Artificial Intelligence and Machine Learning.",
+        url: "https://theraazprofile.vercel.app",
+        image: [
+          "https://theraazprofile.vercel.app/images/raj-mehra-profile-square.webp",
+          "https://theraazprofile.vercel.app/images/raj-mehra-profile-portrait.webp",
+          "https://theraazprofile.vercel.app/images/raj-mehra-profile-landscape.webp",
+        ],
+        alumniOf: {
+          "@type": "CollegeOrUniversity",
+          name: "AKS University",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Satna",
+            addressRegion: "Madhya Pradesh",
+            addressCountry: "IN",
+          },
+        },
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Seoni",
+          addressRegion: "Madhya Pradesh",
+          postalCode: "480661",
+          addressCountry: "IN",
+        },
+        homeLocation: {
+          "@type": "Place",
+          name: "Seoni, Madhya Pradesh, India",
+        },
+        knowsAbout: [
+          "Full Stack Development",
+          "Web Application Development",
+          "Mobile Application Development",
+          "Artificial Intelligence",
+          "Machine Learning",
+        ],
+        sameAs: [
+          PERSONAL_INFO.instagramUrl,
+          PERSONAL_INFO.githubUrl,
+          PERSONAL_INFO.linkedinUrl,
+        ],
       },
-      sameAs: [
-        PERSONAL_INFO.githubUrl,
-        PERSONAL_INFO.linkedinUrl,
-        PERSONAL_INFO.instagramUrl,
-      ],
-    },
-    breadcrumb: {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://theraazprofile.vercel.app",
+      {
+        "@type": "ProfilePage",
+        "@id": "https://theraazprofile.vercel.app/about-raj-mehra#profilepage",
+        url: "https://theraazprofile.vercel.app/about-raj-mehra",
+        name: "About Raj Mehra (Raaz Mehra) — Official Profile & Biography",
+        isPartOf: {
+          "@id": "https://theraazprofile.vercel.app/#website",
         },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "About Raj Mehra",
-          item: "https://theraazprofile.vercel.app/about-raj-mehra",
+        mainEntity: {
+          "@id": "https://theraazprofile.vercel.app/#person",
         },
-      ],
-    },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://theraazprofile.vercel.app",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "About Raj Mehra",
+            item: "https://theraazprofile.vercel.app/about-raj-mehra",
+          },
+        ],
+      },
+    ],
   };
+
+  const safeJsonLd = JSON.stringify(jsonLd).replace(/</g, "\\u003c");
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd }}
       />
 
       <main className="min-h-screen bg-[#05070D] text-[#F8FAFC] pt-28 sm:pt-36 pb-24">
@@ -201,37 +249,56 @@ export default function AboutRajMehraPage() {
               </div>
 
               {/* Verified Profiles */}
-              <div className="p-6 rounded-2xl raaz-card flex items-center justify-between">
-                <span className="text-xs font-mono uppercase tracking-wider text-[#94A3B8]">
-                  Verified Profiles
-                </span>
-                <div className="flex items-center gap-3">
-                  <a
-                    href={PERSONAL_INFO.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2.5 rounded-xl raaz-pill text-[#94A3B8] hover:text-[#F8FAFC] hover:border-[#38BDF8] transition"
-                    aria-label="GitHub Profile"
-                  >
-                    <FaGithub size={18} />
-                  </a>
-                  <a
-                    href={PERSONAL_INFO.linkedinUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2.5 rounded-xl raaz-pill text-[#94A3B8] hover:text-[#38BDF8] hover:border-[#38BDF8] transition"
-                    aria-label="LinkedIn Profile"
-                  >
-                    <FaLinkedin size={18} />
-                  </a>
+              <div className="p-6 rounded-2xl raaz-card space-y-4">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-mono uppercase tracking-wider text-[#38BDF8] font-semibold">
+                    Official Social Profiles
+                  </span>
+                  <span className="text-[10px] font-mono text-[#64748B]">
+                    VERIFIED IDENTITY
+                  </span>
+                </div>
+                <div className="space-y-2.5 text-xs">
                   <a
                     href={PERSONAL_INFO.instagramUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-2.5 rounded-xl raaz-pill text-[#94A3B8] hover:text-[#38BDF8] hover:border-[#38BDF8] transition"
-                    aria-label="Instagram Profile"
+                    className="flex items-center justify-between p-3 rounded-xl raaz-pill text-[#E2E8F0] hover:text-[#38BDF8] hover:border-[#38BDF8] transition"
+                    aria-label="Instagram Profile @itzzzme_raazzz"
                   >
-                    <FaInstagram size={18} />
+                    <span className="inline-flex items-center gap-2.5 font-medium">
+                      <FaInstagram size={16} className="text-pink-400" />
+                      <span>Instagram</span>
+                    </span>
+                    <span className="font-mono text-[#94A3B8]">@itzzzme_raazzz</span>
+                  </a>
+
+                  <a
+                    href={PERSONAL_INFO.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between p-3 rounded-xl raaz-pill text-[#E2E8F0] hover:text-[#38BDF8] hover:border-[#38BDF8] transition"
+                    aria-label="GitHub Profile Rajmehra725"
+                  >
+                    <span className="inline-flex items-center gap-2.5 font-medium">
+                      <FaGithub size={16} />
+                      <span>GitHub</span>
+                    </span>
+                    <span className="font-mono text-[#94A3B8]">Rajmehra725</span>
+                  </a>
+
+                  <a
+                    href={PERSONAL_INFO.linkedinUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between p-3 rounded-xl raaz-pill text-[#E2E8F0] hover:text-[#38BDF8] hover:border-[#38BDF8] transition"
+                    aria-label="LinkedIn Profile Raj Mehra"
+                  >
+                    <span className="inline-flex items-center gap-2.5 font-medium">
+                      <FaLinkedin size={16} className="text-[#38BDF8]" />
+                      <span>LinkedIn</span>
+                    </span>
+                    <span className="font-mono text-[#94A3B8]">Raj Mehra</span>
                   </a>
                 </div>
               </div>
@@ -268,8 +335,11 @@ export default function AboutRajMehraPage() {
               {/* Technical Interests */}
               <div className="space-y-3">
                 <span className="text-xs font-mono uppercase tracking-widest text-[#38BDF8] block">
-                  Technical Focus & Specialization Areas
+                  Development Expertise &amp; Academic AI/ML Specialization
                 </span>
+                <div className="p-4 rounded-2xl bg-[#0A1020] border border-[#2563EB]/25 text-xs text-[#94A3B8] leading-relaxed">
+                  <strong className="text-[#F8FAFC]">Clarity of Scope:</strong> Full Stack Web Development, Mobile App Development, API Integrations, and Databases reflect delivered engineering work; Artificial Intelligence &amp; Machine Learning constitute my current M.Tech CSE academic specialization.
+                </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {PERSONAL_INFO.interests.map((interest, i) => (
                     <div
@@ -352,7 +422,7 @@ export default function AboutRajMehraPage() {
           </div>
 
           {/* Academic Pedigree */}
-          <div className="pt-12 border-t border-white/5">
+          <div className="pt-12 border-t border-white/5 mb-20">
             <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#38BDF8] mb-6">
               <FiBookOpen size={16} />
               <span>Academic Qualifications</span>
@@ -360,21 +430,88 @@ export default function AboutRajMehraPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {EDUCATION_DATA.map((edu, idx) => (
-                <div key={idx} className="p-8 rounded-3xl raaz-card border border-[#2563EB]/25">
-                  <span className="px-3 py-1 rounded-full text-xs font-mono text-[#38BDF8] bg-[#2563EB]/10 border border-[#2563EB]/20 inline-block mb-3">
-                    {edu.period}
-                  </span>
-                  <h4 className="text-xl font-bold text-[#F8FAFC] mb-2">
+                <div key={idx} className="p-8 rounded-3xl raaz-card border border-[#2563EB]/25 space-y-2.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+                    <span
+                      className={`px-3 py-1 rounded-full text-xs font-mono border inline-block ${
+                        edu.status === "Currently Pursuing"
+                          ? "text-[#38BDF8] bg-[#2563EB]/20 border-[#38BDF8]/40 font-semibold"
+                          : "text-emerald-400 bg-emerald-500/10 border-emerald-500/30"
+                      }`}
+                    >
+                      Status: {edu.status}
+                    </span>
+                    <span className="text-[11px] font-mono text-[#94A3B8]">
+                      {edu.location}
+                    </span>
+                  </div>
+                  <h4 className="text-xl font-bold text-[#F8FAFC]">
                     {edu.degree}
                   </h4>
-                  <p className="text-xs font-mono text-[#94A3B8] mb-4">
-                    {edu.institution}
+                  <p className="text-xs font-mono text-[#38BDF8]">
+                    Specialization: {edu.specialization}
+                  </p>
+                  <p className="text-xs font-mono text-[#94A3B8] pb-2">
+                    Institution: {edu.institution} &bull; {edu.location}
                   </p>
                   <p className="text-xs text-[#94A3B8] leading-relaxed pt-3 border-t border-white/5">
-                    <strong className="text-[#F8FAFC]">Curriculum Focus:</strong> {edu.focus}
+                    <strong className="text-[#F8FAFC]">Academic Scope:</strong> {edu.focus}
                   </p>
                 </div>
               ))}
+            </div>
+          </div>
+
+          {/* Development Expertise & Selected Projects */}
+          <div className="pt-12 border-t border-white/5 space-y-12">
+            <div className="space-y-4">
+              <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#38BDF8]">
+                <FiCode size={16} />
+                <span>Core Development Stack</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {SKILLS_DATA.map((group) => (
+                  <div key={group.category} className="p-5 rounded-2xl raaz-card border border-white/5 space-y-2">
+                    <h4 className="text-sm font-bold text-[#F8FAFC]">{group.category}</h4>
+                    <p className="text-xs text-[#94A3B8] leading-relaxed">{group.description}</p>
+                    <div className="flex flex-wrap gap-1.5 pt-1">
+                      {group.skills.slice(0, 4).map((s) => (
+                        <span key={s.name} className="px-2 py-0.5 rounded bg-[#05070D] border border-white/5 text-[10px] font-mono text-[#38BDF8]">
+                          {s.name}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="space-y-4">
+              <div className="flex items-center justify-between gap-4">
+                <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#38BDF8]">
+                  <FiLayers size={16} />
+                  <span>Verified Projects &amp; Case Studies</span>
+                </div>
+                <Link href="/projects" className="text-xs font-mono text-[#38BDF8] hover:underline inline-flex items-center gap-1">
+                  <span>All Projects</span>
+                  <FiArrowUpRight size={13} />
+                </Link>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {VERIFIED_PROJECTS.filter((p) => p.featured).map((project) => (
+                  <Link
+                    key={project.id}
+                    href={`/projects/${project.slug}`}
+                    className="p-5 rounded-2xl raaz-card border border-white/5 hover:border-[#38BDF8]/40 transition space-y-2 block"
+                  >
+                    <span className="text-[10px] font-mono text-[#38BDF8] uppercase block">
+                      {project.platform} &bull; {project.status}
+                    </span>
+                    <h4 className="text-base font-bold text-[#F8FAFC]">{project.title}</h4>
+                    <p className="text-xs text-[#94A3B8] line-clamp-2">{project.tagline}</p>
+                  </Link>
+                ))}
+              </div>
             </div>
           </div>
 

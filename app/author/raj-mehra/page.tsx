@@ -39,10 +39,10 @@ export const metadata: Metadata = {
     type: "profile",
     images: [
       {
-        url: "/profile.webp",
+        url: "/images/raj-mehra-profile-square.webp",
         width: 800,
         height: 800,
-        alt: "Raj Mehra (Raaz Mehra)",
+        alt: "Raj Mehra (Raaz Mehra) — Author Portrait",
       },
     ],
   },
@@ -94,16 +94,26 @@ export default function AuthorProfilePage() {
         "@type": "Person",
         "@id": "https://theraazprofile.vercel.app/#person",
         name: "Raj Mehra",
-        alternateName: ["Raaz Mehra", "Raj Mehra (Raaz Mehra)"],
+        alternateName: "Raaz Mehra",
         jobTitle: "Full Stack Developer & App Developer",
         description:
-          "Raj Mehra (professionally known as Raaz Mehra) is a Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in high-performance web applications, React Native mobile apps, Next.js architecture, and digital solutions.",
+          "Raj Mehra, professionally known as Raaz Mehra, is an independent Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. He focuses on building modern web applications, full-stack software solutions and mobile applications, with an academic specialization in Artificial Intelligence and Machine Learning.",
         url: "https://theraazprofile.vercel.app",
-        image: "https://theraazprofile.vercel.app/profile.webp",
+        image: "https://theraazprofile.vercel.app/images/raj-mehra-profile-square.webp",
+        alumniOf: {
+          "@type": "CollegeOrUniversity",
+          name: "AKS University",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Satna",
+            addressRegion: "Madhya Pradesh",
+            addressCountry: "IN",
+          },
+        },
         sameAs: [
+          PERSONAL_INFO.instagramUrl,
           PERSONAL_INFO.githubUrl,
           PERSONAL_INFO.linkedinUrl,
-          PERSONAL_INFO.instagramUrl,
         ],
         address: {
           "@type": "PostalAddress",
@@ -113,12 +123,13 @@ export default function AuthorProfilePage() {
           addressCountry: "IN",
         },
         knowsAbout: [
+          "Full Stack Development",
+          "Mobile Application Development",
           "React Native Mobile Apps",
           "Next.js App Router Architecture",
-          "Full Stack Web Development",
-          "Three.js & WebGL Interactive Graphics",
           "TypeScript & Node.js",
-          "REST APIs & Database Design",
+          "Artificial Intelligence",
+          "Machine Learning",
         ],
       },
     ],
@@ -159,12 +170,12 @@ export default function AuthorProfilePage() {
             <div className="md:col-span-4 flex justify-center">
               <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-3xl overflow-hidden border-2 border-[#2563EB]/40 shadow-[0_0_40px_rgba(37,99,235,0.3)]">
                 <Image
-                  src={PERSONAL_INFO.profileImage}
+                  src={PERSONAL_INFO.profileSquareImage}
                   alt="Raj Mehra (Raaz Mehra) — Verified Author & Developer"
                   fill
                   priority
                   sizes="(max-width: 768px) 192px, 224px"
-                  className="object-cover object-center filter contrast-[1.04]"
+                  className="object-cover object-top filter contrast-[1.04]"
                 />
               </div>
             </div>
@@ -197,11 +208,10 @@ export default function AuthorProfilePage() {
               </div>
 
               <p className="text-sm sm:text-base text-[#E2E8F0] leading-relaxed pt-2">
-                Raj Mehra (professionally known as Raaz Mehra) is an independent software
-                engineer and digital product developer from Seoni, MP. He is the
-                architect and technical author behind multiple deployed
-                applications including the DeepEdu school management ecosystem,
-                the Star News Networks media platform, and Jan Connect.
+                Raj Mehra, professionally known as Raaz Mehra, is an independent Full Stack
+                Developer and App Developer based in Seoni, Madhya Pradesh, India, currently
+                pursuing an M.Tech in Computer Science &amp; Engineering (AI/ML) at AKS University, Satna.
+                His projects include DeepEdu, Star News Networks, SmileyX, and Jan Connect.
               </p>
 
               {/* Verified External Profiles (sameAs links) */}
@@ -213,7 +223,7 @@ export default function AuthorProfilePage() {
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#38BDF8] text-xs font-mono text-[#F8FAFC] hover:text-[#38BDF8] transition-all"
                 >
                   <FaGithub size={14} />
-                  <span>GitHub</span>
+                  <span>GitHub (@Rajmehra725)</span>
                   <FiExternalLink size={11} className="text-[#94A3B8]" />
                 </a>
 
@@ -224,7 +234,7 @@ export default function AuthorProfilePage() {
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#38BDF8] text-xs font-mono text-[#F8FAFC] hover:text-[#38BDF8] transition-all"
                 >
                   <FaLinkedin size={14} className="text-[#38BDF8]" />
-                  <span>LinkedIn</span>
+                  <span>LinkedIn (Raj Mehra)</span>
                   <FiExternalLink size={11} className="text-[#94A3B8]" />
                 </a>
 
@@ -235,7 +245,7 @@ export default function AuthorProfilePage() {
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#05070D] border border-white/10 hover:border-[#38BDF8] text-xs font-mono text-[#F8FAFC] hover:text-[#38BDF8] transition-all"
                 >
                   <FaInstagram size={14} className="text-pink-400" />
-                  <span>Instagram</span>
+                  <span>Instagram (@itzzzme_raazzz)</span>
                   <FiExternalLink size={11} className="text-[#94A3B8]" />
                 </a>
 

@@ -45,10 +45,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/profile.webp",
-        width: 800,
-        height: 800,
-        alt: "Raj Mehra — Software Developer in Seoni, Madhya Pradesh",
+        url: "/images/raj-mehra-profile-landscape.webp",
+        width: 1200,
+        height: 630,
+        alt: "Raj Mehra (Raaz Mehra) — Software Developer in Seoni, Madhya Pradesh",
       },
     ],
   },
@@ -69,7 +69,7 @@ export default function SoftwareDevelopmentSeoniPage() {
         description:
           "Professional individual software developer and full stack developer based in Seoni, Madhya Pradesh, specializing in high-performance web systems, Android mobile applications, and software architectures.",
         url: "https://theraazprofile.vercel.app",
-        image: "https://theraazprofile.vercel.app/profile.webp",
+        image: "https://theraazprofile.vercel.app/images/raj-mehra-profile-square.webp",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Seoni",

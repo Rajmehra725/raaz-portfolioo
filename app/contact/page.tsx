@@ -19,10 +19,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/profile.webp",
-        width: 800,
-        height: 800,
-        alt: "Contact Raj Mehra",
+        url: "/images/raj-mehra-profile-landscape.webp",
+        width: 1200,
+        height: 630,
+        alt: "Contact Raj Mehra (Raaz Mehra)",
       },
     ],
   },
@@ -39,10 +39,12 @@ export default function ContactPage() {
         url: "https://theraazprofile.vercel.app/contact",
         mainEntity: {
           "@type": "Person",
+          "@id": "https://theraazprofile.vercel.app/#person",
           name: "Raj Mehra",
           alternateName: "Raaz Mehra",
           email: PERSONAL_INFO.email,
           telephone: PERSONAL_INFO.phone,
+          image: "https://theraazprofile.vercel.app/images/raj-mehra-profile-square.webp",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Seoni",

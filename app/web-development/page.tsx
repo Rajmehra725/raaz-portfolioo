@@ -28,10 +28,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/profile.webp",
-        width: 800,
-        height: 800,
-        alt: "Website Development by Raj Mehra",
+        url: "/images/raj-mehra-profile-landscape.webp",
+        width: 1200,
+        height: 630,
+        alt: "Website Development Services by Raj Mehra (Raaz Mehra)",
       },
     ],
   },
@@ -50,10 +50,7 @@ export default function WebDevelopmentPage() {
         name: "Website Development Services",
         serviceType: "Web Development",
         provider: {
-          "@type": "Person",
-          name: "Raj Mehra",
-          alternateName: "Raaz Mehra",
-          url: "https://theraazprofile.vercel.app",
+          "@id": "https://theraazprofile.vercel.app/#person",
         },
         description:
           "High-performance, modern, and accessible website development using Next.js App Router, React 19, and Tailwind CSS.",

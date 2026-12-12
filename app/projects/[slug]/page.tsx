@@ -87,10 +87,7 @@ export default async function ProjectDetailPage({ params }: Props) {
         description: project.overview,
         programmingLanguage: project.technologies,
         author: {
-          "@type": "Person",
-          name: "Raj Mehra",
-          alternateName: "Raaz Mehra",
-          url: "https://theraazprofile.vercel.app",
+          "@id": "https://theraazprofile.vercel.app/#person",
         },
         codeRepository: project.githubLink || "https://github.com/Rajmehra725",
       },
@@ -216,17 +213,23 @@ export default async function ProjectDetailPage({ params }: Props) {
             </div>
           </div>
 
-          {/* Visual Showcase Media */}
+            {/* Visual Showcase Media */}
           <div className="relative rounded-3xl overflow-hidden mb-14 aspect-video bg-[#05070D] border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.7)]">
             <Image
               src={project.image}
               alt={project.title}
               fill
+              unoptimized={project.image.endsWith(".svg")}
               priority
               sizes="(max-width: 1024px) 100vw, 1000px"
               className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0A1020]/80 via-transparent to-transparent pointer-events-none" />
+            {project.visualDisclaimer && (
+              <span className="absolute bottom-3 left-4 z-10 px-3 py-1 rounded-full bg-[#05070D]/85 border border-white/10 text-[11px] font-mono text-[#94A3B8]">
+                {project.visualDisclaimer}
+              </span>
+            )}
           </div>
 
           {/* Overview, Challenge & Solution */}
@@ -285,6 +288,19 @@ export default async function ProjectDetailPage({ params }: Props) {
 
             {/* Sidebar Details */}
             <div className="md:col-span-4 space-y-6">
+              {/* Actual Developer Role */}
+              <div className="p-6 rounded-3xl raaz-card space-y-2 border border-[#2563EB]/25">
+                <h3 className="text-xs font-mono uppercase tracking-widest text-[#38BDF8] font-bold">
+                  Developer Role
+                </h3>
+                <p className="text-sm font-semibold text-[#F8FAFC]">
+                  {project.role || "Full Stack & Application Developer"}
+                </p>
+                <p className="text-[11px] font-mono text-[#94A3B8]">
+                  Author: Raj Mehra (Raaz Mehra)
+                </p>
+              </div>
+
               {/* Tech Stack */}
               <div className="p-6 rounded-3xl raaz-card space-y-3">
                 <h3 className="text-xs font-mono uppercase tracking-widest text-[#38BDF8] font-bold flex items-center gap-2">

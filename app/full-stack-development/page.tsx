@@ -28,10 +28,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/profile.webp",
-        width: 800,
-        height: 800,
-        alt: "Full Stack Development by Raj Mehra",
+        url: "/images/raj-mehra-profile-landscape.webp",
+        width: 1200,
+        height: 630,
+        alt: "Full Stack Development Services by Raj Mehra (Raaz Mehra)",
       },
     ],
   },
@@ -50,10 +50,7 @@ export default function FullStackDevelopmentPage() {
         name: "Full Stack Development Services",
         serviceType: "Full Stack Development",
         provider: {
-          "@type": "Person",
-          name: "Raj Mehra",
-          alternateName: "Raaz Mehra",
-          url: "https://theraazprofile.vercel.app",
+          "@id": "https://theraazprofile.vercel.app/#person",
         },
         description:
           "End-to-end full stack software development using React, Next.js, Node.js, Express, MongoDB, and PostgreSQL.",

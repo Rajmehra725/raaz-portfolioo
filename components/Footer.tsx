@@ -147,10 +147,11 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-3 py-2 rounded-xl raaz-card text-xs font-semibold hover:text-[#38BDF8]"
-                aria-label="GitHub"
+                aria-label="GitHub (Rajmehra725)"
+                title="GitHub: Rajmehra725"
               >
                 <FaGithub size={14} />
-                <span>GitHub</span>
+                <span>GitHub (@Rajmehra725)</span>
               </a>
 
               <a
@@ -158,10 +159,11 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-3 py-2 rounded-xl raaz-card text-xs font-semibold hover:text-[#38BDF8]"
-                aria-label="LinkedIn"
+                aria-label="LinkedIn (Raj Mehra)"
+                title="LinkedIn: Raj Mehra"
               >
                 <FaLinkedin className="text-[#38BDF8]" size={14} />
-                <span>LinkedIn</span>
+                <span>LinkedIn (Raj Mehra)</span>
               </a>
 
               <a
@@ -169,10 +171,11 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-3 py-2 rounded-xl raaz-card text-xs font-semibold hover:text-[#38BDF8]"
-                aria-label="Instagram"
+                aria-label="Instagram (@itzzzme_raazzz)"
+                title="Instagram: @itzzzme_raazzz"
               >
                 <FaInstagram className="text-pink-400" size={14} />
-                <span>Instagram</span>
+                <span>Instagram (@itzzzme_raazzz)</span>
               </a>
             </div>
 

@@ -42,10 +42,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/profile.webp",
-        width: 800,
-        height: 800,
-        alt: "Raj Mehra — Services",
+        url: "/images/raj-mehra-profile-landscape.webp",
+        width: 1200,
+        height: 630,
+        alt: "Raj Mehra (Raaz Mehra) — Development Services",
       },
     ],
   },
@@ -59,10 +59,7 @@ export default function ServicesPage() {
         "@type": "Service",
         serviceType: "Software & Web Development Services",
         provider: {
-          "@type": "Person",
-          name: "Raj Mehra",
-          alternateName: "Raaz Mehra",
-          url: "https://theraazprofile.vercel.app",
+          "@id": "https://theraazprofile.vercel.app/#person",
         },
         areaServed: {
           "@type": "Place",

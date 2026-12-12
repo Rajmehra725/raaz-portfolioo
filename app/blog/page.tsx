@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/profile.webp",
-        width: 800,
-        height: 800,
-        alt: "Raj Mehra Blog",
+        url: "/images/raj-mehra-profile-landscape.webp",
+        width: 1200,
+        height: 630,
+        alt: "Raj Mehra (Raaz Mehra) Engineering Insights Blog",
       },
     ],
   },
@@ -39,18 +39,14 @@ export default function BlogIndexPage() {
         description: "Technical articles on software architecture, Next.js, and mobile development by Raj Mehra.",
         url: "https://theraazprofile.vercel.app/blog",
         author: {
-          "@type": "Person",
-          name: "Raj Mehra",
-          alternateName: "Raaz Mehra",
-          url: "https://theraazprofile.vercel.app",
+          "@id": "https://theraazprofile.vercel.app/#person",
         },
         hasPart: BLOG_ARTICLES.map((art) => ({
           "@type": "TechArticle",
           headline: art.title,
           description: art.excerpt,
           author: {
-            "@type": "Person",
-            name: "Raj Mehra",
+            "@id": "https://theraazprofile.vercel.app/#person",
           },
           datePublished: art.datePublished,
           dateModified: art.dateModified,

@@ -97,6 +97,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               src={project.image}
               alt={project.title}
               fill
+              unoptimized={project.image.endsWith(".svg")}
               sizes="(max-width: 768px) 100vw, 800px"
               className="object-cover"
             />

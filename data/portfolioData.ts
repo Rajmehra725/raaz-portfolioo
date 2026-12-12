@@ -9,8 +9,10 @@ export interface ProjectItem {
   category: "Mobile Apps" | "SaaS & Web" | "AI & 3D" | "Full Stack" | "Next.js";
   platform: "Mobile Application" | "Web" | "Android" | "Web & Mobile" | "Cross-Platform";
   status: "Live" | "Development" | "Concept";
+  role?: string;
   featured: boolean;
   image: string;
+  visualDisclaimer?: string;
   overview: string;
   challenge?: string;
   solution?: string;
@@ -21,6 +23,16 @@ export interface ProjectItem {
   liveLink?: string;
   githubLink?: string;
   playStoreLink?: string;
+}
+
+export interface EducationItem {
+  degree: string;
+  specialization: string;
+  status: string;
+  period: string;
+  institution: string;
+  location: string;
+  focus: string;
 }
 
 export interface ServiceItem {
@@ -99,13 +111,14 @@ export const PERSONAL_INFO = {
     "Backend Developer",
     "Digital Solutions Specialist",
   ],
-  bio: "Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. Specializing in modern websites, scalable full-stack web applications, React Native mobile apps, and high-performance digital experiences. From building multi-role school SaaS platforms like DeepEdu to engineering high-traffic media ecosystems for Star News Networks, I design and build production-ready software.",
+  academicFocus: "Artificial Intelligence & Machine Learning (M.Tech Pursuing)",
+  bio: "Raj Mehra, professionally known as Raaz Mehra, is an independent Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. He focuses on building modern web applications, full-stack software solutions and mobile applications, with an academic specialization in Artificial Intelligence and Machine Learning.",
   aboutIntro:
-    "I am Raj Mehra (professionally known as Raaz Mehra), an independent software engineer and full stack developer based in Seoni, Madhya Pradesh, India. I specialize in building responsive modern websites, robust web applications with Next.js and React, and fluid cross-platform mobile applications with React Native and Expo.",
+    "Raj Mehra, professionally known as Raaz Mehra, is an independent Full Stack Developer and App Developer based in Seoni, Madhya Pradesh, India. He focuses on building modern web applications, full-stack software solutions and mobile applications, with an academic specialization in Artificial Intelligence and Machine Learning.",
   aboutExtended: [
-    "My development background started with foundational Computer Science principles, systems programming, and algorithms in C and C++, which instilled a relentless commitment to clean code, architectural efficiency, and memory mindfulness.",
-    "Today, I build end-to-end applications across the modern TypeScript ecosystem: crafting intuitive interfaces with React 19 and Tailwind CSS, architecting scalable backend APIs with Node.js and Express, and engineering resilient database schemas with MongoDB and PostgreSQL.",
-    "Whether developing institutional school management suites like DeepEdu, regional digital news publishing engines for Star News Networks, civic engagement portals like Jan Connect, or experimental 3D WebGL interfaces with Three.js, my focus remains on performance, reliability, and delivering practical value.",
+    "My practical development background began with foundational Computer Science principles, systems programming, and algorithms in C and C++, which instilled a steady focus on clean code, architectural efficiency, and reliability.",
+    "Today, I build end-to-end applications across the modern JavaScript and TypeScript ecosystem — crafting responsive interfaces with React 19, Next.js 16, and Tailwind CSS, mobile apps with React Native and Expo Router, and scalable APIs with Node.js, Express, MongoDB, and PostgreSQL.",
+    "Alongside independent web and mobile software development, I am currently pursuing a Master of Technology (M.Tech) in Computer Science and Engineering specializing in Artificial Intelligence & Machine Learning at AKS University, Satna, Madhya Pradesh — continuously bridging applied software engineering with graduate AI/ML study.",
   ],
   philosophy:
     "Engineering rigor meets clean, user-centric craftsmanship. Software should not just work reliably — it should load fast, feel intuitive, and scale gracefully.",
@@ -131,7 +144,9 @@ export const PERSONAL_INFO = {
   linkedinUrl: "https://www.linkedin.com/in/raj-mehra-181a80233/",
   instagramUrl: "https://www.instagram.com/itzzzme_raazzz/",
   resumeUrl: "/resume.pdf",
-  profileImage: "/profile.webp",
+  profileImage: "/images/raj-mehra-profile-portrait.webp",
+  profileSquareImage: "/images/raj-mehra-profile-square.webp",
+  profileLandscapeImage: "/images/raj-mehra-profile-landscape.webp",
   siteUrl: "https://theraazprofile.vercel.app",
 };
 
@@ -418,6 +433,7 @@ export const VERIFIED_PROJECTS: ProjectItem[] = [
     category: "Mobile Apps",
     platform: "Mobile Application",
     status: "Development",
+    role: "Full Stack & Mobile Application Developer",
     featured: true,
     image: "/images/Roomy.png",
     overview:
@@ -463,6 +479,7 @@ export const VERIFIED_PROJECTS: ProjectItem[] = [
     category: "SaaS & Web",
     platform: "Web",
     status: "Live",
+    role: "Next.js Full Stack Developer",
     featured: true,
     image: "/images/Ajax.png",
     overview:
@@ -500,6 +517,7 @@ export const VERIFIED_PROJECTS: ProjectItem[] = [
     category: "Mobile Apps",
     platform: "Android",
     status: "Live",
+    role: "React Native Android App Developer",
     featured: true,
     image: "/images/Lyf.png",
     overview:
@@ -531,6 +549,53 @@ export const VERIFIED_PROJECTS: ProjectItem[] = [
       "Paper UI",
       "Reanimated",
       "Axios",
+    ],
+    githubLink: "https://github.com/Rajmehra725",
+  },
+  {
+    id: "smileyx",
+    slug: "smileyx",
+    title: "SmileyX (RaazChat Pro)",
+    tagline: "Real-Time Messaging, Privacy Modes & Social Communication Platform",
+    category: "Mobile Apps",
+    platform: "Web & Mobile",
+    status: "Development",
+    role: "Full Stack & Mobile Application Developer",
+    featured: true,
+    image: "/images/biography/ch7-smileyx-concept.svg",
+    visualDisclaimer: "Conceptual interface visual representing the verified SurveyCardApp & SurveyCardBackend modules.",
+    overview:
+      "SmileyX (RaazChat Pro) is a multi-module real-time messaging and community platform comprising an Expo Router / React Native mobile client (SurveyCardApp), a modular Node.js, Express 5, Socket.IO, and MongoDB backend (SurveyCardBackend), and a built-in web admin moderation dashboard.",
+    challenge:
+      "Modern messaging tools often trade off user presence privacy and expressive lightweight workflows for heavy, noisy interfaces, while lacking built-in community moderation controls.",
+    solution:
+      "Architected an event-driven communication engine using Socket.IO, REST API routes, Zod validation, and node-cron scheduling alongside native-first Expo mobile screens supporting ephemeral Secret Rooms, Ghost Mode privacy toggles, and scheduled Time Capsules.",
+    architecture: [
+      "Expo Router mobile application (SurveyCardApp) built with React Native, NativeWind, Reanimated, and Socket.IO client.",
+      "Express 5 backend API (SurveyCardBackend) featuring JWT & OTP authentication, Helmet, CORS, and rate limiting.",
+      "Real-time WebSocket event pipeline powered by Socket.IO for 1-on-1 chats, group rooms, read receipts, and reactions.",
+      "MongoDB + Mongoose schemas with node-cron scheduled tasks for timed capsules and expiring story moments.",
+    ],
+    objectives: [
+      "Provide seamless real-time messaging, groups, and community circles with user-controlled privacy states.",
+      "Combine Expressive social modes (Moments, Feelings, Secret Rooms, Time Capsules) inside a single mobile architecture.",
+      "Support server-side user governance and reporting through an integrated web admin dashboard.",
+    ],
+    features: [
+      "Real-time 1-on-1 & Group Messaging with delivery/read receipts, replies, and reactions.",
+      "Secret Rooms protected by 6-digit access codes with ephemeral message lifecycles.",
+      "Ghost Mode privacy toggle hiding online presence, active status, and last-seen visibility.",
+      "Time Capsules cron scheduler, 24-hour Moments & Feelings status sharing, and in-chat ChatPlay polls.",
+    ],
+    technologies: [
+      "React Native",
+      "Expo Router",
+      "NativeWind",
+      "Node.js",
+      "Express 5",
+      "Socket.IO",
+      "MongoDB",
+      "TypeScript",
     ],
     githubLink: "https://github.com/Rajmehra725",
   },
@@ -790,13 +855,26 @@ export const TIMELINE_EXPERIENCE: TimelineItem[] = [
   },
 ];
 
-// Verified Academic Credentials
-export const EDUCATION_DATA = [
+export const EDUCATION_DATA: EducationItem[] = [
   {
-    degree: "Bachelor of Technology in Computer Science & Engineering",
-    period: "Verified CS Academic Curriculum",
-    institution: "Engineering Institution, Madhya Pradesh, India",
-    focus: "Data Structures, Algorithms, Database Management Systems, Software Engineering, Web Technologies.",
+    degree: "Master of Technology (M.Tech) — Computer Science & Engineering",
+    specialization: "Artificial Intelligence & Machine Learning",
+    status: "Currently Pursuing",
+    period: "Currently Pursuing",
+    institution: "AKS University",
+    location: "Satna, Madhya Pradesh",
+    focus:
+      "Graduate academic specialization in Artificial Intelligence, Machine Learning, intelligent computing models, and algorithmic problem-solving (academic focus distinct from deployed full-stack & mobile client engineering).",
+  },
+  {
+    degree: "Bachelor of Technology (B.Tech) — Computer Science & Engineering",
+    specialization: "Computer Science & Engineering",
+    status: "Completed",
+    period: "Completed",
+    institution: "AKS University",
+    location: "Satna, Madhya Pradesh",
+    focus:
+      "Data Structures, Algorithms, Database Management Systems, Operating Systems, Software Engineering, and Modern Web Technologies.",
   },
 ];
 
@@ -975,6 +1053,40 @@ export const BLOG_ARTICLES: BlogArticle[] = [
         body: [
           "Whether building an institutional school management system like DeepEdu, a digital news portal, or a customer ordering application, custom development ensures your software addresses exact local requirements.",
           "Working directly with a software engineer in Seoni eliminates agency middlemen, streamlines real-time communication in IST, and delivers scalable production code.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "exploring-ai-ml-foundations-mtech-cse",
+    title: "Academic Exploration in Artificial Intelligence & Machine Learning During M.Tech CSE",
+    subtitle: "Connecting practical full-stack software engineering with graduate AI and Machine Learning studies at AKS University, Satna.",
+    category: "AI/ML & Learning",
+    readTime: "6 min read",
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    coverImage: "/images/raj-mehra-profile-landscape.webp",
+    excerpt:
+      "Pursuing a Master of Technology (M.Tech) in Computer Science & Engineering with an AI/ML specialization provides structured mathematical rigor behind modern software systems — bridging algorithmic thinking with full-stack engineering practice.",
+    technologies: ["Artificial Intelligence", "Machine Learning", "Computer Science", "M.Tech CSE", "Systems Thinking"],
+    keyTakeaways: [
+      "Treating AI/ML as rigorous graduate study rather than buzzword marketing.",
+      "How data pipelines, API latency, and backend storage foundations complement intelligent software design.",
+      "Balancing full-stack application delivery with continuous graduate research at AKS University, Satna.",
+    ],
+    content: [
+      {
+        heading: "Why Strong Software Engineering Supports AI/ML Study",
+        body: [
+          "Across web applications built with Next.js and mobile platforms in React Native, understanding clean data flow, schema design, and reliable REST contracts builds the exact systems discipline needed when studying data-driven and intelligent computing models.",
+          "Rather than viewing software engineering and Artificial Intelligence / Machine Learning as separate silos, my M.Tech CSE (AI/ML) studies at AKS University deepen the mathematical and algorithmic foundations behind software architecture.",
+        ],
+      },
+      {
+        heading: "Honest Positioning Between Study and Production Work",
+        body: [
+          "In personal engineering branding, accuracy matters: while my delivered client and production work spans full-stack web apps, Android news applications, and cross-platform SaaS backends, Artificial Intelligence and Machine Learning remain my active academic specialization as I pursue my M.Tech degree.",
+          "Keeping continuous curiosity — understanding data structures, learning mechanics cleanly, and refining engineering fundamentals — remains the foundation for building more helpful tools in the future.",
         ],
       },
     ],

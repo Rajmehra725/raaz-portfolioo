@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     type: "profile",
     images: [
       {
-        url: "/profile.webp",
+        url: "/images/raj-mehra-profile-square.webp",
         width: 800,
         height: 800,
         alt: "Raj Mehra (Raj Dehariya / Raaz Mehra)",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     title: "The Story of Raj Mehra — Bilingual Official Biography",
     description:
       "Read the complete verified story of Raj Mehra (Raj Dehariya / Raaz Mehra) in English and Hindi.",
-    images: ["/profile.webp"],
+    images: ["/images/raj-mehra-profile-landscape.webp"],
   },
   robots: {
     index: true,
@@ -80,7 +80,7 @@ export default function BiographyLandingPage() {
         alternateName: ["Raj Dehariya", "Raaz Mehra"],
         jobTitle: "Software Engineer",
         url: `${siteUrl}/`,
-        image: `${siteUrl}/profile.webp`,
+        image: `${siteUrl}/images/raj-mehra-profile-square.webp`,
         address: {
           "@type": "PostalAddress",
           addressLocality: "Seoni",

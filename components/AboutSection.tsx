@@ -77,8 +77,9 @@ export default function AboutSection() {
                 Direct Professional Facts
               </span>
               <ul className="text-xs font-mono space-y-2 text-[#94A3B8]">
-                <li><strong className="text-[#F8FAFC]">Name:</strong> Raj Mehra (Raaz)</li>
-                <li><strong className="text-[#F8FAFC]">Title:</strong> Full Stack & App Developer</li>
+                <li><strong className="text-[#F8FAFC]">Name:</strong> Raj Mehra (Raaz Mehra)</li>
+                <li><strong className="text-[#F8FAFC]">Title:</strong> Full Stack &amp; App Developer</li>
+                <li><strong className="text-[#F8FAFC]">Education:</strong> M.Tech CSE (AI/ML) — Pursuing</li>
                 <li><strong className="text-[#F8FAFC]">Location:</strong> Seoni, MP, India (480661)</li>
                 <li><strong className="text-[#F8FAFC]">Core Stacks:</strong> React, Next.js, React Native</li>
                 <li><strong className="text-[#F8FAFC]">Availability:</strong> Available for Projects</li>
@@ -109,12 +110,12 @@ export default function AboutSection() {
             {/* Portrait Frame */}
             <div className="relative rounded-3xl p-3 bg-gradient-to-b from-[#2563EB]/25 via-[#0A1020] to-[#05070D] border border-[#2563EB]/30 shadow-[0_15px_50px_rgba(0,0,0,0.7)] group overflow-hidden">
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-[#05070D]">
-                <Image
+                  <Image
                   src={PERSONAL_INFO.profileImage}
                   alt="Raj Mehra (Raaz Mehra) — Full Stack Developer & App Developer"
                   fill
                   sizes="(max-width: 1024px) 100vw, 400px"
-                  className="object-cover filter contrast-[1.03] transition-transform duration-700 group-hover:scale-105"
+                  className="object-cover object-top filter contrast-[1.03] transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#05070D] via-transparent to-transparent pointer-events-none" />
               </div>

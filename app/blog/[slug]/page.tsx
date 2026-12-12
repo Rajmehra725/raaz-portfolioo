@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         {
           url: article.coverImage?.startsWith("http")
             ? article.coverImage
-            : `https://theraazprofile.vercel.app${article.coverImage || "/profile.webp"}`,
+            : `https://theraazprofile.vercel.app${article.coverImage || "/images/raj-mehra-profile-landscape.webp"}`,
           width: 1200,
           height: 630,
           alt: article.title,
@@ -87,17 +87,12 @@ export default async function BlogDetailPage({ params }: Props) {
         headline: article.title,
         description: article.excerpt,
         author: {
-          "@type": "Person",
-          name: "Raj Mehra",
-          alternateName: "Raaz Mehra",
-          url: "https://theraazprofile.vercel.app",
+          "@id": "https://theraazprofile.vercel.app/#person",
         },
         datePublished: article.datePublished,
         dateModified: article.dateModified,
         publisher: {
-          "@type": "Person",
-          name: "Raj Mehra",
-          url: "https://theraazprofile.vercel.app",
+          "@id": "https://theraazprofile.vercel.app/#person",
         },
         mainEntityOfPage: {
           "@type": "WebPage",

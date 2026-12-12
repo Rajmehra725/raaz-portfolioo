@@ -112,19 +112,37 @@ export default function ExperienceSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
-                className="p-8 rounded-3xl raaz-card border border-[#1677FF]/20"
+                className="p-8 rounded-3xl raaz-card border border-[#1677FF]/25 space-y-3"
               >
-                <span className="px-3 py-1 rounded-full text-xs font-mono text-[#39A9FF] bg-[#1677FF]/10 border border-[#1677FF]/20 inline-block mb-3">
-                  {edu.period}
-                </span>
-                <h4 className="text-xl font-bold text-[#F5F7FF] mb-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span
+                    className={`px-3 py-1 rounded-full text-xs font-mono border inline-block ${
+                      edu.status === "Currently Pursuing"
+                        ? "text-[#38BDF8] bg-[#2563EB]/20 border-[#38BDF8]/40 font-semibold"
+                        : "text-emerald-400 bg-emerald-500/10 border-emerald-500/30"
+                    }`}
+                  >
+                    Status: {edu.status}
+                  </span>
+                  <span className="text-[11px] font-mono text-[#929BB0]">
+                    {edu.location}
+                  </span>
+                </div>
+
+                <h4 className="text-xl font-bold text-[#F5F7FF]">
                   {edu.degree}
                 </h4>
-                <p className="text-xs font-mono text-[#929BB0] mb-4">
-                  {edu.institution}
+
+                <p className="text-xs font-mono text-[#38BDF8]">
+                  Specialization: {edu.specialization}
                 </p>
+
+                <p className="text-xs font-mono text-[#929BB0]">
+                  Institution: {edu.institution} &bull; {edu.location}
+                </p>
+
                 <p className="text-xs text-[#929BB0] leading-relaxed pt-3 border-t border-white/5">
-                  <strong className="text-[#F5F7FF]">Curriculum Focus:</strong> {edu.focus}
+                  <strong className="text-[#F5F7FF]">Academic Scope:</strong> {edu.focus}
                 </p>
               </motion.div>
             ))}

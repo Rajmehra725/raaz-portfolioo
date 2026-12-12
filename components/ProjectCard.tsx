@@ -44,6 +44,7 @@ export default function ProjectCard({
           src={project.image}
           alt={`Preview of ${project.title} - ${project.platform}`}
           fill
+          unoptimized={project.image.endsWith(".svg")}
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
         />
