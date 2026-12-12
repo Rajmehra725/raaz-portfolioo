@@ -64,3 +64,7 @@
 - Bilingual Landing Hub: https://theraazprofile.vercel.app/biography
 - English Biography Edition: https://theraazprofile.vercel.app/biography/en
 - Hindi Biography Edition: https://theraazprofile.vercel.app/biography/hi
+
+## Official Photo Gallery & Visual Media
+- Photo Gallery: https://theraazprofile.vercel.app/gallery
+- Dedicated Google Image Sitemap: https://theraazprofile.vercel.app/image-sitemap.xml

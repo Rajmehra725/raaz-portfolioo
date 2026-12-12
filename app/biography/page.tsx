@@ -248,6 +248,10 @@ export default function BiographyLandingPage() {
                 Services
               </Link>
               <span>•</span>
+              <Link href="/gallery" className="hover:text-[#F3D06B] transition">
+                Photo Gallery
+              </Link>
+              <span>•</span>
               <Link href="/contact" className="hover:text-[#F3D06B] transition">
                 Contact
               </Link>

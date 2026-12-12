@@ -1,6 +1,7 @@
 // app/sitemap.ts
 import { MetadataRoute } from "next";
 import { VERIFIED_PROJECTS, BLOG_ARTICLES } from "@/data/portfolioData";
+import { getScannedGalleryItems } from "@/lib/galleryScanner";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://theraazprofile.vercel.app";
@@ -12,6 +13,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "daily",
       priority: 1.0,
+    },
+    {
+      url: `${baseUrl}/gallery`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9,
+      images: getScannedGalleryItems().map((item) => `${baseUrl}${item.jpegFallbackSrc}`),
     },
     {
       url: `${baseUrl}/biography`,

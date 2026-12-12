@@ -17,11 +17,11 @@
 }
 
 .bio-serif {
-  font-family: var(--font-bio-serif), var(--font-bio-devanagari), Georgia, "Times New Roman", serif;
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", "Kohinoor Devanagari", "Nirmala UI", serif;
 }
 
 .bio-sans {
-  font-family: var(--font-bio-sans), var(--font-bio-devanagari), system-ui, sans-serif;
+  font-family: var(--font-inter), "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", system-ui, sans-serif;
 }
 
 .bio-film-grain {

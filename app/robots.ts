@@ -22,6 +22,9 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://theraazprofile.vercel.app/sitemap.xml",
+    sitemap: [
+      "https://theraazprofile.vercel.app/sitemap.xml",
+      "https://theraazprofile.vercel.app/image-sitemap.xml",
+    ],
   };
 }

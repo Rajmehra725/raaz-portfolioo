@@ -9,6 +9,7 @@ import ExpertiseSection from "@/components/ExpertiseSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import ProcessSection from "@/components/ProcessSection";
 import ExperienceSection from "@/components/ExperienceSection";
+import GallerySection from "@/components/GallerySection";
 import FaqSection from "@/components/FaqSection";
 import ContactExperience from "@/components/ContactExperience";
 
@@ -36,7 +37,10 @@ export default function Home() {
       {/* 7. Trajectory & Career Experience Timeline */}
       <ExperienceSection />
 
-      {/* 8. Comprehensive FAQ & Search Answer Engine (AEO) */}
+      {/* 8. Curated Apple-Inspired Photo Gallery Preview */}
+      <GallerySection />
+
+      {/* 9. Comprehensive FAQ & Search Answer Engine (AEO) */}
       <FaqSection />
 
       {/* 9. Contact Experience Hub & Functional Inquiry Form */}

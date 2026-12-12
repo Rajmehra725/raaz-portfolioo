@@ -61,6 +61,7 @@ export default function Footer() {
               {[
                 { name: "Home", href: "/" },
                 { name: "Biography (The Story)", href: "/biography" },
+                { name: "Photo Gallery", href: "/gallery" },
                 { name: "About Raj Mehra", href: "/about-raj-mehra" },
                 { name: "All Services", href: "/services" },
                 { name: "Web Development", href: "/web-development" },
